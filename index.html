@@ -724,9 +724,6 @@ table.diff tr:last-child td{border-bottom:0}
 }
 
 </style>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style id="site-switcher-and-b-styles">
 /* ===== TOP-LEVEL ENTIRE-WEBSITE SWITCHER BAR ===== */
 .site-switcher-bar {
@@ -742,7 +739,7 @@ table.diff tr:last-child td{border-bottom:0}
   justify-content: space-between;
   padding: 0 20px;
   z-index: 99999;
-  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: 'Geist', -apple-system, 'Segoe UI', Roboto, sans-serif;
   box-sizing: border-box;
 }
 .site-switcher-brand {
@@ -815,18 +812,16 @@ body.mode-site-a #site-b-wrapper {
 }
 html.mode-site-b {
   height: auto !important;
-  overflow-y: auto !important;
-  overflow-x: clip !important;
-  background: #FDFBF7 !important;
+  overflow: visible !important;
+  background: #F7F6F2 !important;
   scroll-behavior: smooth;
 }
 body.mode-site-b {
   margin: 0;
   padding: 48px 0 0 0;
-  background: #FDFBF7 !important;
+  background: #F7F6F2 !important;
   color: #181D25 !important;
-  overflow-x: clip;
-  overflow-y: auto !important;
+  overflow: visible !important;
   height: auto !important;
 }
 body.mode-site-b #site-a-wrapper {
@@ -838,19 +833,19 @@ body.mode-site-b #site-b-wrapper {
 
 /* ===== SITE B: STORYBRAND + DIRECT RESPONSE STANDALONE WEBSITE ===== */
 #site-b-wrapper {
-  --sb-paper: #FDFBF7;
+  --sb-paper: #F7F6F2;
   --sb-white: #FFFFFF;
-  --sb-linen: #F4EFE6;
+  --sb-linen: #F7F6F2;
   --sb-ink: #11161D;
   --sb-ink-soft: #2B3340;
   --sb-muted: #555E6C;
-  --sb-gold: #8F6A1D;
+  --sb-gold: #8A6A22;
   --sb-gold-bright: #D6B25E;
   --sb-gold-hover: #755514;
-  --sb-rule: #E4DDD0;
+  --sb-rule: #E3E1DA;
   --sb-rule-dark: rgba(255,255,255,0.14);
-  --sb-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
-  --sb-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --sb-serif: 'Geist', -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --sb-sans: 'Geist', -apple-system, 'Segoe UI', Roboto, sans-serif;
   font-family: var(--sb-sans);
   color: var(--sb-ink);
   background: var(--sb-paper);
@@ -1850,6 +1845,89 @@ body.mode-site-b #site-b-wrapper {
     padding: 26px 22px;
   }
 }
+
+
+.sw-short { display: none; }
+@media (max-width: 520px) { .sw-long { display: none; } .sw-short { display: inline; } .site-switch-btn { padding: 6px 12px; } }
+/* Mobile overflow fixes */
+#site-b-wrapper .sb-calc-grid > *, #site-b-wrapper .sb-hero-grid > *, #site-b-wrapper .sb-split > *, #site-b-wrapper .sb-assist-layout > * { min-width: 0; }
+#site-b-wrapper .sb-select, #site-b-wrapper .sb-input { max-width: 100%; min-width: 0; }
+@media (max-width: 640px) {
+  .site-switcher-pills { max-width: 100%; }
+  .site-switch-btn { padding: 6px 10px; }
+  #site-b-wrapper .sb-calc-form, #site-b-wrapper .sb-calc-results { padding: 24px 18px; }
+}
+/* ===== LEVEL 9 VIRTUAL BRAND RESTYLE (Geist, Obsidian, Alabaster, Burnished Champagne Gold) ===== */
+#site-b-wrapper, #site-b-wrapper * { font-family: 'Geist', -apple-system, 'Segoe UI', Roboto, sans-serif; }
+#site-b-wrapper .sb-header svg, #site-b-wrapper svg { font-family: inherit; }
+#site-b-wrapper { font-size: 17px; background: #FFFFFF; color: #0B0F14; }
+#site-b-wrapper .sb-h1, #site-b-wrapper .sb-h2, #site-b-wrapper .sb-problem-num, #site-b-wrapper .sb-step-num,
+#site-b-wrapper .sb-assist-num, #site-b-wrapper .sb-assist-detail h3, #site-b-wrapper .sb-res-big,
+#site-b-wrapper .sb-contrast-col h3, #site-b-wrapper .sb-standard-num, #site-b-wrapper .sb-pullquote {
+  font-family: 'Geist', -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
+#site-b-wrapper .sb-h1 { font-weight: 700; letter-spacing: -0.035em; line-height: 1.04; font-size: clamp(40px, 4.4vw, 60px); }
+#site-b-wrapper .sb-h2 { font-weight: 700; letter-spacing: -0.03em; line-height: 1.1; font-size: clamp(32px, 3.2vw, 44px); }
+#site-b-wrapper .sb-problem-num, #site-b-wrapper .sb-step-num, #site-b-wrapper .sb-assist-num, #site-b-wrapper .sb-standard-num { font-weight: 700; letter-spacing: -0.03em; }
+#site-b-wrapper .sb-step-num { font-size: 40px; }
+#site-b-wrapper .sb-assist-detail h3 { font-weight: 700; letter-spacing: -0.03em; }
+#site-b-wrapper .sb-res-big { font-weight: 700; letter-spacing: -0.035em; }
+#site-b-wrapper .sb-contrast-col h3 { font-weight: 700; letter-spacing: -0.025em; font-size: 24px; }
+#site-b-wrapper .sb-pullquote { font-weight: 600; letter-spacing: -0.015em; font-size: 21px; }
+#site-b-wrapper .sb-lead { font-size: 17px; }
+#site-b-wrapper .sb-eyebrow { font-weight: 700; letter-spacing: 0.12em; }
+
+/* Seamless obsidian header into hero */
+#site-b-wrapper .sb-header { background: rgba(11, 15, 20, 0.97); border-bottom: 1px solid rgba(255,255,255,0.10); }
+#site-b-wrapper .sb-logo img { height: 38px; }
+#site-b-wrapper .sb-nav-link { color: #D5DBE4; font-weight: 500; }
+#site-b-wrapper .sb-nav-link:hover { color: #FFFFFF; }
+#site-b-wrapper .sb-signin { color: #D5DBE4; }
+#site-b-wrapper .sb-signin:hover { color: #FFFFFF; }
+#site-b-wrapper .sb-burger { color: #FFFFFF; border-color: rgba(255,255,255,0.25); }
+#site-b-wrapper .sb-mobile-drawer { background: #0B0F14; border-bottom: 1px solid rgba(255,255,255,0.10); }
+#site-b-wrapper .sb-mobile-drawer a { color: #F5F6F8; border-bottom-color: rgba(255,255,255,0.10); }
+#site-b-wrapper .sb-dropdown { border-color: #E3E1DA; border-radius: 12px; }
+
+#site-b-wrapper .sb-hero { background: #0B0F14; border-bottom: 0; padding: 84px 0 96px; }
+#site-b-wrapper .sb-hero .sb-h1 { color: #FFFFFF; }
+#site-b-wrapper .sb-hero .sb-lead { color: #C5CDD8; font-size: 17.5px; }
+#site-b-wrapper .sb-hero .sb-text-link { color: #FFFFFF; border-bottom-color: #D6B25E; }
+#site-b-wrapper .sb-hero .sb-text-link:hover { color: #D6B25E; }
+#site-b-wrapper .sb-hero-proof { border-top-color: rgba(255,255,255,0.14); }
+#site-b-wrapper .sb-hero-proof-item strong { color: #FFFFFF; }
+#site-b-wrapper .sb-hero-proof-item span { color: #AEB8C6; }
+#site-b-wrapper .sb-hero .sb-photo-caption { border-top-color: rgba(255,255,255,0.14); color: #AEB8C6; }
+#site-b-wrapper .sb-hero .sb-photo-caption strong { color: #FFFFFF; }
+
+/* Buttons */
+#site-b-wrapper .sb-btn { font-weight: 700; border-radius: 8px; letter-spacing: -0.01em; }
+#site-b-wrapper .sb-btn-gold, #site-b-wrapper a.sb-btn-gold { background: #D6B25E; color: #0B0F14; }
+#site-b-wrapper .sb-btn-gold:hover { background: #E2C171; }
+#site-b-wrapper .sb-btn-primary, #site-b-wrapper a.sb-btn-primary { background: #0B0F14; color: #FFFFFF; }
+
+/* Obsidian bands */
+#site-b-wrapper .sb-sec-dark, #site-b-wrapper .sb-final-cta, #site-b-wrapper .sb-footer, #site-b-wrapper .sb-calc-results { background: #0B0F14; }
+#site-b-wrapper .sb-footer { border-top: 1px solid rgba(255,255,255,0.08); }
+
+/* Light bands */
+#site-b-wrapper .sb-sec-white, #site-b-wrapper .sb-assist-detail { background: #FFFFFF; }
+#site-b-wrapper .sb-sec-linen, #site-b-wrapper .sb-sec-paper, #site-b-wrapper .sb-directory { background: #F7F6F2; }
+#site-b-wrapper .sb-assist-btn.active { background: #F7F6F2; }
+#site-b-wrapper .sb-input, #site-b-wrapper .sb-select, #site-b-wrapper .sb-choice-pill { background: #FFFFFF; border-color: #D5D3CB; }
+#site-b-wrapper .sb-choice-pill.active { background: #0B0F14; border-color: #0B0F14; color: #FFFFFF; }
+
+/* Plan band on obsidian */
+#site-b-wrapper #sb-plan .sb-steps-grid { border-top-color: rgba(255,255,255,0.14); }
+#site-b-wrapper #sb-plan .sb-step h3 { color: #FFFFFF; font-weight: 700; letter-spacing: -0.015em; }
+#site-b-wrapper #sb-plan .sb-step p { color: #B9C2CF; }
+#site-b-wrapper #sb-plan .sb-step-num { color: #D6B25E; }
+
+/* Photography: sharp architectural framing */
+#site-b-wrapper .sb-photo-frame img { border-radius: 14px; border: 1px solid rgba(11, 15, 20, 0.10); aspect-ratio: 4 / 3; object-fit: cover; }
+#site-b-wrapper .sb-hero .sb-photo-frame img { border-color: rgba(255,255,255,0.16); box-shadow: 0 30px 70px rgba(0,0,0,0.45); }
+#site-b-wrapper .sb-wide-photo { border-radius: 14px; border: 1px solid rgba(11, 15, 20, 0.10); aspect-ratio: 16 / 7; object-position: center 30%; }
+#site-b-wrapper .sb-photo-caption { font-size: 14.5px; }
 </style>
 </head>
 <body class="mode-site-b">
@@ -1860,8 +1938,8 @@ body.mode-site-b #site-b-wrapper {
     <span>Level 9 Virtual Website Comparison</span>
   </div>
   <div class="site-switcher-pills" role="tablist" aria-label="Choose website version">
-    <button type="button" class="site-switch-btn" id="btnSiteA" role="tab" aria-selected="false">Site A: Current Showcase</button>
-    <button type="button" class="site-switch-btn active" id="btnSiteB" role="tab" aria-selected="true">Site B: StoryBrand + Direct Response</button>
+    <button type="button" class="site-switch-btn" id="btnSiteA" role="tab" aria-selected="false"><span class="sw-long">Site A: Current Showcase</span><span class="sw-short">Site A: Current</span></button>
+    <button type="button" class="site-switch-btn active" id="btnSiteB" role="tab" aria-selected="true"><span class="sw-long">Site B: StoryBrand + Direct Response</span><span class="sw-short">Site B: StoryBrand</span></button>
   </div>
   <div class="site-switcher-hint">Switch full websites anytime</div>
 </div>
@@ -3144,7 +3222,7 @@ body.mode-site-b #site-b-wrapper {
   <header class="sb-header" id="sbHeader">
     <div class="sb-header-inner">
       <a href="#sb-top" class="sb-logo" aria-label="Level 9 Virtual Home">
-        <img src="assets/l9v-logo-dark.png" alt="Level 9 Virtual">
+        <img src="assets/l9v-logo-light.png" alt="Level 9 Virtual">
       </a>
 
       <nav class="sb-nav" aria-label="Primary navigation">
@@ -3229,7 +3307,7 @@ body.mode-site-b #site-b-wrapper {
 
       <div class="sb-header-actions">
         <a href="#sb-footer" class="sb-signin">Sign in to OS</a>
-        <a href="#sb-money-check" class="sb-btn sb-btn-primary sb-btn-header">Run the 60-Second Money Check</a>
+        <a href="#sb-money-check" class="sb-btn sb-btn-gold sb-btn-header">Run the 60-Second Money Check</a>
       </div>
 
       <button type="button" class="sb-burger" id="sbBurger" aria-expanded="false">Menu</button>
@@ -3255,7 +3333,7 @@ body.mode-site-b #site-b-wrapper {
             <h1 class="sb-h1">Stop Letting Good Customers Go Cold While You Run Everything Yourself.</h1>
             <p class="sb-lead">We build and set up 5 AI assistants inside your own business account in 60 days, backed by real Level 9 Virtual AI Operators. You approve every outgoing message, you keep every customer record, and you own the entire system permanently.</p>
             <div class="sb-hero-actions">
-              <a href="#sb-money-check" class="sb-btn sb-btn-primary">Run the 60-Second Money Check</a>
+              <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
               <a href="#sb-plan" class="sb-text-link">See how the 60-day rollout works &rarr;</a>
             </div>
             <div class="sb-hero-proof">
@@ -3419,12 +3497,12 @@ body.mode-site-b #site-b-wrapper {
     </section>
 
     <!-- 5. THE 3-STEP PLAN (HOW IT WORKS) -->
-    <section class="sb-sec sb-sec-paper" id="sb-plan">
+    <section class="sb-sec sb-sec-dark" id="sb-plan">
       <div class="sb-container">
         <div class="sb-narrow">
-          <p class="sb-eyebrow">The 3-Step Plan</p>
-          <h2 class="sb-h2">A clear path to owning your AI team in 60 days.</h2>
-          <p class="sb-lead" style="margin-bottom:0;">No heavy tech projects and no disruption to your crew. We roll out one assistant every two weeks so each job proves itself before we add the next.</p>
+          <p class="sb-eyebrow sb-eyebrow-light">The 3-Step Plan</p>
+          <h2 class="sb-h2 sb-h2-light">A clear path to owning your AI team in 60 days.</h2>
+          <p class="sb-lead sb-lead-light" style="margin-bottom:0;">No heavy tech projects and no disruption to your crew. We roll out one assistant every two weeks so each job proves itself before we add the next.</p>
         </div>
 
         <div class="sb-steps-grid">
@@ -3435,18 +3513,18 @@ body.mode-site-b #site-b-wrapper {
           </div>
           <div class="sb-step">
             <div class="sb-step-num">02</div>
-            <h3>We Build and Set Up Your 5 Owned AI Assistants</h3>
+            <h3>60-Day Owned AI Rollout</h3>
             <p>We write your Company Rulebook and set up all 5 assistants inside your own account over 60 days, starting with your Chief of Staff on Day 1.</p>
           </div>
           <div class="sb-step">
             <div class="sb-step-num">03</div>
-            <h3>Approve Messages Daily While Your System Runs</h3>
+            <h3>Daily Operation With Your Approval</h3>
             <p>Spend a few minutes each morning approving drafts in your voice while your team or a Dedicated AI Operator keeps every job moving.</p>
           </div>
         </div>
 
         <div>
-          <a href="#sb-money-check" class="sb-btn sb-btn-primary">Run the 60-Second Money Check</a>
+          <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
         </div>
       </div>
     </section>
@@ -3643,7 +3721,7 @@ body.mode-site-b #site-b-wrapper {
     </section>
 
     <!-- 8. SUCCESS VS FAILURE + OWNERSHIP STANDARDS -->
-    <section class="sb-sec sb-sec-paper" id="sb-standards">
+    <section class="sb-sec sb-sec-white" id="sb-standards">
       <div class="sb-container">
         <img src="assets/sb-success-freedom.jpg" alt="Relaxed business owner stepping outside into late afternoon sunlight with a coffee cup" class="sb-wide-photo">
 
