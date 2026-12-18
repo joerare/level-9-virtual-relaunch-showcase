@@ -532,6 +532,145 @@ table.diff tr:last-child td{border-bottom:0}
   .ed-close-lead h2{font-size:32px}
 }
 
+/* ===== Modern 2026 High-End Brand UI Components (Slide 02 Homepage) ===== */
+.sec.obsidian.hero-ambient{
+  background:
+    radial-gradient(ellipse 65% 55% at 78% 22%, rgba(201,162,77,.13), transparent 62%),
+    radial-gradient(ellipse 50% 45% at 18% 85%, rgba(92,124,168,.09), transparent 60%),
+    var(--obsidian);
+  position:relative;
+}
+.ws-shell{
+  background:linear-gradient(180deg, rgba(24,31,42,.92) 0%, rgba(13,18,25,.96) 100%);
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:14px;
+  box-shadow:0 30px 70px rgba(0,0,0,.55), 0 0 0 1px rgba(201,162,77,.12) inset;
+  overflow:hidden;
+}
+.ws-top{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08);
+  background:rgba(255,255,255,.02);font-size:11.5px;color:var(--ondark-muted);
+}
+.ws-dots{display:flex;gap:6px;align-items:center}
+.ws-dots i{width:8px;height:8px;border-radius:50%;background:rgba(255,255,255,.18);display:block}
+.ws-status{display:inline-flex;align-items:center;gap:6px;color:var(--gold-bright);font-weight:600;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+.ws-status i{width:6px;height:6px;border-radius:50%;background:#34D399;box-shadow:0 0 8px rgba(52,211,153,.7);display:block}
+.ws-body{padding:20px}
+.ws-draft-meta{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-bright);font-weight:600}
+.ws-draft-meta span:last-child{color:var(--ondark-muted);letter-spacing:.04em;text-transform:none;font-weight:500}
+.ws-draft{
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.08);
+  border-radius:10px;padding:16px;margin-bottom:16px;
+}
+.ws-draft-to{font-size:12px;color:var(--ondark-muted);margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid rgba(255,255,255,.07)}
+.ws-draft-to strong{color:#fff;font-weight:550}
+.ws-draft p{font-size:13.5px;line-height:1.55;color:#E6EBF2;margin:0 0 14px}
+.ws-actions{display:flex;gap:8px;align-items:center}
+.ws-btn-ok{padding:7px 13px;border-radius:6px;background:var(--gold);color:var(--obsidian);font-size:12px;font-weight:650;border:0}
+.ws-btn-ed{padding:7px 12px;border-radius:6px;background:rgba(255,255,255,.06);color:#E2E7EE;font-size:12px;font-weight:500;border:1px solid rgba(255,255,255,.12)}
+.ws-dock{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding-top:14px;border-top:1px solid rgba(255,255,255,.08)}
+.ws-chip{text-align:center;padding:8px 4px;border-radius:7px;background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.07)}
+.ws-chip.on{background:rgba(201,162,77,.12);border-color:rgba(201,162,77,.42)}
+.ws-chip b{display:block;font-size:11px;color:#fff;font-weight:600;margin-bottom:2px}
+.ws-chip span{display:block;font-size:10px;color:var(--ondark-muted)}
+.ws-chip.on span{color:var(--gold-bright)}
+
+/* Modern Shift Split */
+.m-shift{display:grid;grid-template-columns:1fr 1.08fr;gap:32px;margin-top:36px;align-items:stretch}
+.m-shift-left{padding:32px 28px 32px 0;display:flex;flex-direction:column;justify-content:center}
+.m-shift-right{
+  background:radial-gradient(ellipse 80% 70% at 90% 10%, rgba(201,162,77,.14), transparent 60%), var(--obsidian);
+  color:#fff;border-radius:14px;padding:34px 36px;
+  border:1px solid rgba(255,255,255,.10);
+  box-shadow:0 24px 54px rgba(11,15,20,.16);
+}
+.m-shift-tag{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:14px;color:var(--muted)}
+.m-shift-right .m-shift-tag{color:var(--gold-bright)}
+.m-shift h3{font-size:24px;margin:0 0 22px}
+.m-shift-items{display:grid;gap:16px}
+.m-shift-item{display:flex;gap:14px;align-items:flex-start}
+.m-ico{width:34px;height:34px;border-radius:8px;display:flex;align-items:center;justify-content:center;flex:0 0 34px;margin-top:1px}
+.m-ico.bad{background:rgba(11,15,20,.06);color:#6B7280}
+.m-ico.good{background:rgba(201,162,77,.15);color:var(--gold-bright);border:1px solid rgba(201,162,77,.35)}
+.m-shift-item b{display:block;font-size:15.5px;margin-bottom:2px;font-weight:600}
+.m-shift-item span{display:block;font-size:14px;line-height:1.45;color:var(--muted)}
+.m-shift-right .m-shift-item b{color:#fff}
+.m-shift-right .m-shift-item span{color:var(--ondark-muted)}
+
+/* Interactive 5-Assistant Visual Showcase */
+.ai-showcase{display:grid;grid-template-columns:320px 1fr;gap:32px;margin-top:36px;align-items:stretch}
+.ai-tabs{display:flex;flex-direction:column;gap:6px}
+.ai-tab{
+  display:grid;grid-template-columns:34px 1fr auto;gap:12px;align-items:center;
+  text-align:left;padding:15px 16px;border-radius:10px;border:1px solid transparent;
+  background:transparent;cursor:pointer;transition:all .15s;color:var(--ink);
+}
+.ai-tab:hover{background:var(--alabaster)}
+.ai-tab.active{background:var(--obsidian);color:#fff;border-color:var(--obsidian);box-shadow:0 12px 28px rgba(11,15,20,.14)}
+.ai-tab .n{font-size:12px;font-weight:650;color:var(--gold-light);font-variant-numeric:tabular-nums}
+.ai-tab.active .n{color:var(--gold-bright)}
+.ai-tab b{display:block;font-size:15.5px;font-weight:600;line-height:1.2}
+.ai-tab small{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+.ai-tab.active small{color:var(--ondark-muted)}
+.ai-tab .dayp{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;font-weight:600;padding:4px 8px;border-radius:999px;background:var(--alabaster);color:var(--muted)}
+.ai-tab.active .dayp{background:rgba(201,162,77,.18);color:var(--gold-bright)}
+
+.ai-stage{
+  background:radial-gradient(ellipse 75% 60% at 85% 15%, rgba(201,162,77,.12), transparent 60%), var(--obsidian);
+  border-radius:14px;padding:32px;color:#fff;border:1px solid rgba(255,255,255,.10);
+  display:flex;flex-direction:column;justify-content:space-between;gap:22px;
+  box-shadow:0 24px 54px rgba(11,15,20,.14);
+}
+.ai-stage-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.ai-stage-kicker{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-bright);font-weight:600;margin-bottom:6px}
+.ai-stage h3{font-size:26px;color:#fff;margin:0 0 6px}
+.ai-stage .ai-desc{font-size:14.5px;color:var(--ondark-muted);margin:0;max-width:520px}
+.ai-mock{
+  background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.10);
+  border-radius:10px;padding:20px;
+}
+.ai-mock-bar{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px;padding-bottom:10px;border-bottom:1px solid rgba(255,255,255,.08);font-size:12px;color:var(--ondark-muted)}
+.ai-mock-bar b{color:#fff;font-weight:600}
+.ai-mock-body{font-size:14px;line-height:1.6;color:#E5EAF1;margin:0 0 16px}
+.ai-mock-foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+
+/* Modern Visual Progress Flow (How It Works) */
+.m-flow{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:46px;position:relative}
+.m-flow::before{
+  content:'';position:absolute;top:24px;left:24px;right:120px;height:1px;
+  background:linear-gradient(90deg, var(--gold) 0%, rgba(11,15,20,.16) 100%);
+  z-index:0;
+}
+.m-node{position:relative;z-index:1}
+.m-node-circle{
+  width:48px;height:48px;border-radius:12px;background:var(--obsidian);color:var(--gold-bright);
+  display:flex;align-items:center;justify-content:center;margin-bottom:20px;
+  box-shadow:0 10px 24px rgba(11,15,20,.14);border:1px solid rgba(201,162,77,.35);
+}
+.m-node-step{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-light);font-weight:600;margin-bottom:6px}
+.m-node h3{font-size:20px;margin:0 0 8px;color:var(--ink)}
+.m-node p{font-size:14.5px;line-height:1.55;color:var(--muted);margin:0}
+
+/* Diagnostic Visual Bars */
+.viz-bars{display:grid;gap:10px;margin:16px 0 18px}
+.viz-bar-row{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:center;font-size:13px;color:var(--ondark-muted)}
+.viz-track{grid-column:1 / -1;height:6px;border-radius:99px;background:rgba(255,255,255,.08);overflow:hidden}
+.viz-fill{height:100%;border-radius:99px;background:linear-gradient(90deg, var(--gold) 0%, var(--gold-bright) 100%)}
+
+/* Explore Icon Headers */
+.ed-ex-icon{width:32px;height:32px;border-radius:8px;background:rgba(11,15,20,.06);color:var(--ink);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.ed-ex-col.lead-col .ed-ex-icon{background:var(--obsidian);color:var(--gold-bright)}
+
+/* Closing Pillars with Icons */
+.ed-pillar-ico{width:32px;height:32px;border-radius:8px;background:rgba(201,162,77,.14);border:1px solid rgba(201,162,77,.3);color:var(--gold-bright);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+
+@container (max-width: 980px){
+  .m-shift,.ai-showcase{grid-template-columns:1fr}
+  .m-flow{grid-template-columns:1fr;gap:28px}
+  .m-flow::before{display:none}
+}
+
 </style>
 </head>
 <body>
@@ -769,70 +908,149 @@ table.diff tr:last-child td{border-bottom:0}
               </div>
             </header>
 
-            <!-- 1. UNIFIED OBSIDIAN HERO (OPEN EDITORIAL, ZERO BOXED CARD) -->
-            <section class="sec obsidian" id="hero">
+            <!-- 1. MODERN OBSIDIAN HERO WITH LIVE WORKSPACE UI PREVIEW -->
+            <section class="sec obsidian hero-ambient" id="hero">
               <div class="inner heroGrid">
                 <div>
                   <p class="s-eyebrow">Owned AI Infrastructure for Established Businesses</p>
                   <h1 class="s-h1">We Build It. We Set It Up. You Own Your AI.</h1>
-                  <p class="s-sub">Level 9 Virtual builds custom AI assistants and pairs them with trained AI Operators inside your own account. You keep full control of your data, approve every message, and never pay an agency to rent someone else's software.</p>
+                  <p class="s-sub">Custom AI assistants and trained AI Operators set up inside your own account. You own the data, approve every draft, and never rent agency software.</p>
                   <button type="button" class="btn gold heroCta" data-goto="2:businesscheck">Run the 60-Second Business Check</button>
-                  <div class="trust"><span><i></i>Set up in your own account</span><span><i></i>Approval on every message</span><span><i></i>Direct AI provider billing</span></div>
+                  <div class="trust"><span><i></i>Your own account</span><span><i></i>Approval on every message</span><span><i></i>Direct AI billing</span></div>
                 </div>
-                <div class="ed-hero-list">
-                  <div class="ed-hero-head">Ownership Standards</div>
-                  <div class="ed-hero-row"><span class="ed-hero-num">01</span><span>Custom AI assistants set up directly inside your own business account</span></div>
-                  <div class="ed-hero-row"><span class="ed-hero-num">02</span><span>Paired with a Dedicated AI Operator, a real person from Level 9 Virtual who joins your team</span></div>
-                  <div class="ed-hero-row"><span class="ed-hero-num">03</span><span>Auto-send stays off at first; every outbound draft waits for your OK</span></div>
-                  <div class="ed-hero-row"><span class="ed-hero-num">04</span><span>Your customer list, voice guide, and Company Rulebook stay permanently yours</span></div>
+                <div class="ws-shell" aria-label="Owned AI Workspace Preview">
+                  <div class="ws-top">
+                    <div class="ws-dots"><i></i><i></i><i></i><span style="margin-left:6px;color:#fff;font-weight:550">Owner Workspace · Private Account</span></div>
+                    <span class="ws-status"><i></i>Approval Mode On</span>
+                  </div>
+                  <div class="ws-body">
+                    <div class="ws-draft-meta"><span>Sales Assistant · Ready for Your OK</span><span>Past-Customer Check-In</span></div>
+                    <div class="ws-draft">
+                      <div class="ws-draft-to">To: <strong>David M.</strong> · Last service 11 months ago · Matched to your voice guide</div>
+                      <p>"Hi David, hope the system has been running smoothly since last spring. We are opening next week's tune-up schedule and wanted to check in before the rush. Want me to hold a spot?"</p>
+                      <div class="ws-actions"><span class="ws-btn-ok">Approve &amp; Send</span><span class="ws-btn-ed">Edit Draft</span></div>
+                    </div>
+                    <div class="ws-dock">
+                      <div class="ws-chip on"><b>Chief</b><span>Active</span></div>
+                      <div class="ws-chip on"><b>Sales</b><span>1 Draft</span></div>
+                      <div class="ws-chip"><b>Mktg</b><span>Day 29</span></div>
+                      <div class="ws-chip"><b>Ops</b><span>Day 43</span></div>
+                      <div class="ws-chip"><b>Finance</b><span>Day 57</span></div>
+                    </div>
+                  </div>
                 </div>
               </div>
             </section>
 
-            <!-- 2. THE SHIFT (WARM ALABASTER, OPEN 2-COL WITH SINGLE VERTICAL HAIRLINE, ZERO BOXES) -->
+            <!-- 2. THE SHIFT (MODERN VISUAL SPLIT - SHORT SCANNABLE COPY) -->
             <section class="sec alabaster" id="shift">
               <div class="inner">
                 <p class="s-eyebrow">The Shift</p>
-                <h2 class="s-h2">Stop renting software. Own the operating system behind your team.</h2>
-                <p class="s-sub">Most business owners face a false choice: hand their customer records to an outside agency that owns the tooling, or leave follow-up and daily admin to whoever finds a spare hour.</p>
-                <div class="ed-shift">
-                  <div class="ed-shift-col">
-                    <h3>Renting Agency AI</h3>
-                    <ul class="ed-shift-list">
-                      <li><span class="ed-dash">&times;</span><span>An outside vendor runs your customer list on its own platform and retains the workflows when the engagement ends.</span></li>
-                      <li><span class="ed-dash">&times;</span><span>Generic templates go out without your voice or owner-level approval controls.</span></li>
-                      <li><span class="ed-dash">&times;</span><span>Your internal team never builds durable AI capability inside the business.</span></li>
-                    </ul>
+                <h2 class="s-h2">Stop renting software. Own the AI inside your business.</h2>
+                <div class="m-shift">
+                  <div class="m-shift-left">
+                    <div class="m-shift-tag">Rented Agency Software</div>
+                    <h3>You pay every month. They keep the system.</h3>
+                    <div class="m-shift-items">
+                      <div class="m-shift-item"><span class="m-ico bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><div><b>Platform lock-in</b><span>Workflows live in the agency's account, not yours.</span></div></div>
+                      <div class="m-shift-item"><span class="m-ico bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><div><b>Generic outbound</b><span>Templates go out without your voice or approval.</span></div></div>
+                      <div class="m-shift-item"><span class="m-ico bad"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg></span><div><b>Zero internal capability</b><span>Your team never learns to operate AI daily.</span></div></div>
+                    </div>
                   </div>
-                  <div class="ed-shift-col right">
-                    <h3>Owning Your AI With Level 9 Virtual</h3>
-                    <ul class="ed-shift-list">
-                      <li><span class="ed-check">&#10003;</span><span>Every AI assistant is set up inside your own account. You own the setup and the data.</span></li>
-                      <li><span class="ed-check">&#10003;</span><span>Drafts are written in your voice and wait for your approval before anything leaves your business.</span></li>
-                      <li><span class="ed-check">&#10003;</span><span>We train your point of contact and team to operate alongside the assistants every day.</span></li>
-                    </ul>
+                  <div class="m-shift-right">
+                    <div class="m-shift-tag">Level 9 Virtual · Owned AI</div>
+                    <h3>Set up in your account. Yours permanently.</h3>
+                    <div class="m-shift-items">
+                      <div class="m-shift-item"><span class="m-ico good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3"/></svg></span><div><b>100% client-owned infrastructure</b><span>Your account, customer records, voice guide, and Company Rulebook stay yours.</span></div></div>
+                      <div class="m-shift-item"><span class="m-ico good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></span><div><b>Owner approval before anything sends</b><span>Auto-send stays off at first. Every draft waits for your OK.</span></div></div>
+                      <div class="m-shift-item"><span class="m-ico good"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></span><div><b>Backed by a Dedicated AI Operator</b><span>We train your team and can pair a real operator from Level 9 Virtual to run it daily.</span></div></div>
+                    </div>
                   </div>
                 </div>
               </div>
             </section>
 
-            <!-- 3. 60-SECOND BUSINESS CHECK (PURE WHITE, OPEN FORM + SINGLE OBSIDIAN READOUT) -->
-            <section class="sec light" id="businesscheck">
+            <!-- 3. INTERACTIVE 5-ASSISTANT VISUAL SHOWCASE (PURE WHITE, CLICKABLE PRODUCT PREVIEW) -->
+            <section class="sec light" id="team">
+              <div class="inner">
+                <p class="s-eyebrow">Owned AI Team Launch · 60-Day Rollout</p>
+                <h2 class="s-h2">Five custom AI assistants, set up one function at a time.</h2>
+                <p class="s-sub" style="margin-bottom:0">Click any assistant below to preview what it drafts inside your own account.</p>
+
+                <div class="ai-showcase">
+                  <div class="ai-tabs" role="tablist">
+                    <button type="button" class="ai-tab active" data-ai-tab="chief"><span class="n">01</span><div><b>Chief of Staff</b><small>Executive priorities &amp; briefs</small></div><span class="dayp">Day 1</span></button>
+                    <button type="button" class="ai-tab" data-ai-tab="sales"><span class="n">02</span><div><b>Sales Assistant</b><small>Past customers &amp; open quotes</small></div><span class="dayp">Day 15</span></button>
+                    <button type="button" class="ai-tab" data-ai-tab="mktg"><span class="n">03</span><div><b>Marketing Assistant</b><small>Content &amp; review follow-ups</small></div><span class="dayp">Day 29</span></button>
+                    <button type="button" class="ai-tab" data-ai-tab="ops"><span class="n">04</span><div><b>Operations Assistant</b><small>SOPs &amp; client onboarding</small></div><span class="dayp">Day 43</span></button>
+                    <button type="button" class="ai-tab" data-ai-tab="fin"><span class="n">05</span><div><b>Finance Assistant</b><small>Invoice drafts &amp; cash prep</small></div><span class="dayp">Day 57</span></button>
+                  </div>
+
+                  <div class="ai-stage" data-ai-panel="chief">
+                    <div class="ai-stage-top"><div><div class="ai-stage-kicker">Assistant 01 · Live on Day 1</div><h3>AI Chief of Staff</h3><p class="ai-desc">Organizes daily executive priorities, summarizes open threads, and keeps leadership aligned to your Company Rulebook.</p></div><span class="ws-status"><i></i>Owner Account</span></div>
+                    <div class="ai-mock">
+                      <div class="ai-mock-bar"><b>Morning Executive Brief · 7:30 AM</b><span>3 items need your decision</span></div>
+                      <p class="ai-mock-body">1. Two commercial estimates over $12,000 have waited 4 days for follow-up.<br>2. Operations checklist for Thursday's onboarding is ready for sign-off.<br>3. Weekly invoice summary shows 4 accounts past 30 days.</p>
+                      <div class="ai-mock-foot"><div class="ws-actions"><span class="ws-btn-ok">Review Priorities</span><span class="ws-btn-ed">Assign to POC</span></div><span style="font-size:12px;color:var(--ondark-muted)">Drafts only · You stay in command</span></div>
+                    </div>
+                  </div>
+
+                  <div class="ai-stage" data-ai-panel="sales" style="display:none">
+                    <div class="ai-stage-top"><div><div class="ai-stage-kicker">Assistant 02 · Live on Day 15</div><h3>AI Sales Assistant</h3><p class="ai-desc">Identifies quiet past customers and unanswered quotes, then drafts personal check-ins in your exact voice.</p></div><span class="ws-status"><i></i>Approval Required</span></div>
+                    <div class="ai-mock">
+                      <div class="ai-mock-bar"><b>Open Quote Follow-Up · Draft #14</b><span>Quote sent 6 days ago</span></div>
+                      <p class="ai-mock-body">"Hey Sarah, wanted to check if any questions came up on the estimate we sent last Tuesday. Happy to adjust timing or walk through the options whenever works best for you."</p>
+                      <div class="ai-mock-foot"><div class="ws-actions"><span class="ws-btn-ok">Approve &amp; Send</span><span class="ws-btn-ed">Edit Draft</span></div><span style="font-size:12px;color:var(--ondark-muted)">Matched to your voice guide</span></div>
+                    </div>
+                  </div>
+
+                  <div class="ai-stage" data-ai-panel="mktg" style="display:none">
+                    <div class="ai-stage-top"><div><div class="ai-stage-kicker">Assistant 03 · Live on Day 29</div><h3>AI Marketing Assistant</h3><p class="ai-desc">Drafts local authority posts, seasonal campaigns, and personal review requests built from completed jobs.</p></div><span class="ws-status"><i></i>Approval Required</span></div>
+                    <div class="ai-mock">
+                      <div class="ai-mock-bar"><b>Completed Job Review Check-In</b><span>Job closed yesterday</span></div>
+                      <p class="ai-mock-body">"Hi Mark, glad our crew could get everything wrapped up smoothly yesterday. If you have 30 seconds to share how the visit went, here is our direct link. Thank you for trusting our team."</p>
+                      <div class="ai-mock-foot"><div class="ws-actions"><span class="ws-btn-ok">Approve &amp; Queue</span><span class="ws-btn-ed">Revise Tone</span></div><span style="font-size:12px;color:var(--ondark-muted)">Zero generic blasts</span></div>
+                    </div>
+                  </div>
+
+                  <div class="ai-stage" data-ai-panel="ops" style="display:none">
+                    <div class="ai-stage-top"><div><div class="ai-stage-kicker">Assistant 04 · Live on Day 43</div><h3>AI Operations Assistant</h3><p class="ai-desc">Turns repeatable team work into clean SOPs, onboarding checklists, and handoff summaries inside your existing tools.</p></div><span class="ws-status"><i></i>Team Ready</span></div>
+                    <div class="ai-mock">
+                      <div class="ai-mock-bar"><b>New Client Onboarding Checklist</b><span>Generated from Rulebook</span></div>
+                      <p class="ai-mock-body">1. Welcome packet drafted for owner review.<br>2. Kickoff calendar invite staged for point of contact.<br>3. Internal job folder and task checklist prepared.</p>
+                      <div class="ai-mock-foot"><div class="ws-actions"><span class="ws-btn-ok">Approve Checklist</span><span class="ws-btn-ed">Edit Steps</span></div><span style="font-size:12px;color:var(--ondark-muted)">Built into your existing tools</span></div>
+                    </div>
+                  </div>
+
+                  <div class="ai-stage" data-ai-panel="fin" style="display:none">
+                    <div class="ai-stage-top"><div><div class="ai-stage-kicker">Assistant 05 · Live on Day 57</div><h3>AI Finance Assistant</h3><p class="ai-desc">Prepares polite unpaid-invoice follow-up drafts and weekly cash visibility summaries. Money always requires owner OK.</p></div><span class="ws-status"><i></i>Owner OK Mandatory</span></div>
+                    <div class="ai-mock">
+                      <div class="ai-mock-bar"><b>Unpaid Invoice Reminder · 15 Days</b><span>$2,450 balance</span></div>
+                      <p class="ai-mock-body">"Hi Tom, quick friendly check-in on Invoice #1048 from earlier this month. Attaching the copy here in case it got buried. Let us know if you need anything on our end."</p>
+                      <div class="ai-mock-foot"><div class="ws-actions"><span class="ws-btn-ok">Approve &amp; Send</span><span class="ws-btn-ed">Hold</span></div><span style="font-size:12px;color:var(--ondark-muted)">Pricing &amp; billing never auto-send</span></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- 4. 60-SECOND BUSINESS CHECK (WARM ALABASTER, MODERN VISUAL DIAGNOSTIC) -->
+            <section class="sec alabaster" id="businesscheck">
               <div class="inner">
                 <p class="s-eyebrow">Executive Diagnostic · Complimentary</p>
                 <h2 class="s-h2">60-Second Business Check</h2>
-                <p class="s-sub">Quantify the repeat revenue sitting inside your existing customer records using only your own numbers. No sales call required.</p>
+                <p class="s-sub">See what is sitting inside your past customer list using only your own numbers. No sales call required.</p>
                 <div class="ed-calc" id="homeCalc">
                   <div class="ed-calc-form">
-                    <div class="field"><span class="qlabel">1. What kind of business do you run?</span><div class="choices">
+                    <div class="field"><span class="qlabel">1. Business type</span><div class="choices">
                       <button type="button" class="choice active" data-type="hvac">HVAC</button>
                       <button type="button" class="choice" data-type="medspa">Med spa</button>
                       <button type="button" class="choice" data-type="auto">Auto repair</button>
                       <button type="button" class="choice" data-type="tire">Tire shop</button>
                       <button type="button" class="choice" data-type="other">Other</button>
                     </div></div>
-                    <div class="field"><label for="hSale">2. Average sale per customer visit or job ($)</label><input class="inp" id="hSale" data-sale inputmode="decimal" placeholder="Example: 485"></div>
-                    <div class="field"><label for="hCount">3. Past customers who have not bought in 90 days or more</label><input class="inp" id="hCount" data-count inputmode="numeric" placeholder="Enter a number or select a range below">
+                    <div class="field"><label for="hSale">2. Average sale per visit or job ($)</label><input class="inp" id="hSale" data-sale inputmode="decimal" placeholder="Example: 485"></div>
+                    <div class="field"><label for="hCount">3. Past customers quiet for 90+ days</label><input class="inp" id="hCount" data-count inputmode="numeric" placeholder="Enter a number or select a range">
                       <div class="choices" style="margin-top:12px">
                         <button type="button" class="choice" data-range="100">100+</button>
                         <button type="button" class="choice" data-range="250">250+</button>
@@ -840,7 +1058,7 @@ table.diff tr:last-child td{border-bottom:0}
                         <button type="button" class="choice" data-range="1000">1,000+</button>
                       </div>
                     </div>
-                    <div class="field"><span class="qlabel">4. Do you also send quotes or invoices?</span><div class="choices">
+                    <div class="field"><span class="qlabel">4. Do you send quotes or invoices?</span><div class="choices">
                       <button type="button" class="choice" data-quotes="yes">Yes</button>
                       <button type="button" class="choice" data-quotes="no">No</button>
                     </div></div>
@@ -849,72 +1067,72 @@ table.diff tr:last-child td{border-bottom:0}
                       <div class="field"><label for="hUnpaid">Unpaid invoices ($)</label><input class="inp" id="hUnpaid" data-unpaid inputmode="decimal" placeholder="Optional"></div>
                     </div>
                   </div>
-                  <div class="ed-res" data-results></div>
+                  <div class="ed-res" data-results style="border-radius:14px"></div>
                 </div>
               </div>
             </section>
 
-            <!-- 4. FLAGSHIP ENGAGEMENT: OWNED AI TEAM LAUNCH (WARM ALABASTER, OPEN NUMBERED LEDGER, ZERO BOXES) -->
-            <section class="sec alabaster" id="team">
-              <div class="inner">
-                <p class="s-eyebrow">Flagship Engagement · 60-Day Rollout</p>
-                <h2 class="s-h2">Owned AI Team Launch</h2>
-                <p class="s-sub">Five custom AI assistants set up inside your own account over 60 days, one core function at a time, so your leadership team and staff adopt each assistant cleanly without disrupting operations.</p>
-                <div class="ed-ledger">
-                  <div class="ed-ledger-row"><div class="ed-ledger-num">01</div><div class="ed-ledger-role"><b>Chief of Staff</b><span>Day 1</span></div><p class="ed-ledger-desc">Daily priorities, executive briefs, and cross-team coordination anchored to your Company Rulebook.</p></div>
-                  <div class="ed-ledger-row"><div class="ed-ledger-num">02</div><div class="ed-ledger-role"><b>Sales</b><span>Day 15</span></div><p class="ed-ledger-desc">Past-customer check-ins, open quote follow-ups, and pipeline hygiene drafted in your voice.</p></div>
-                  <div class="ed-ledger-row"><div class="ed-ledger-num">03</div><div class="ed-ledger-role"><b>Marketing</b><span>Day 29</span></div><p class="ed-ledger-desc">Content drafts, campaign prep, and customer review follow-ups waiting for your approval.</p></div>
-                  <div class="ed-ledger-row"><div class="ed-ledger-num">04</div><div class="ed-ledger-role"><b>Operations</b><span>Day 43</span></div><p class="ed-ledger-desc">SOP drafting, scheduling coordination, and client onboarding checklists across your team.</p></div>
-                  <div class="ed-ledger-row"><div class="ed-ledger-num">05</div><div class="ed-ledger-role"><b>Finance</b><span>Day 57</span></div><p class="ed-ledger-desc">Invoice follow-up drafts, weekly cash summaries, and bookkeeping preparation.</p></div>
-                </div>
-                <p class="ed-inline-note"><strong>Human-in-the-loop by design:</strong> Every assistant writes drafts for your team's OK. Money, pricing, refunds, and legal items always require owner approval. Pair your owned AI with a Dedicated AI Operator from Level 9 Virtual for hands-on daily execution.</p>
-              </div>
-            </section>
-
-            <!-- 5. HOW IT WORKS (PURE WHITE, 3 OPEN EDITORIAL COLUMNS, ZERO BOXES) -->
+            <!-- 5. HOW IT WORKS (PURE WHITE, MODERN HORIZONTAL VISUAL FLOW WITH SVG NODES) -->
             <section class="sec light" id="how">
               <div class="inner">
-                <p class="s-eyebrow">Implementation Architecture</p>
-                <h2 class="s-h2">We handle the setup. Your team stays in control.</h2>
-                <p class="s-sub">A disciplined three-stage process built for busy owners who already run a team.</p>
-                <div class="ed-steps">
-                  <div class="ed-step"><div class="ed-step-num">01</div><h3>Map Your Voice &amp; Rules</h3><p>We work with your point of contact to document your Company Rulebook, tone of voice, approval boundaries, and existing tools.</p></div>
-                  <div class="ed-step"><div class="ed-step-num">02</div><h3>Set Up Inside Your Account</h3><p>We configure each AI assistant inside your own private account and connect the tools your business already uses.</p></div>
-                  <div class="ed-step"><div class="ed-step-num">03</div><h3>Review, Fine-Tune &amp; Own</h3><p>Your team reviews real drafts, sends feedback for fine-tuning, and keeps full permanent ownership of every setup.</p></div>
+                <p class="s-eyebrow">How It Works</p>
+                <h2 class="s-h2">Three steps from kickoff to full ownership.</h2>
+                <div class="m-flow">
+                  <div class="m-node">
+                    <div class="m-node-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></svg></div>
+                    <div class="m-node-step">Step 01</div>
+                    <h3>Map Your Voice &amp; Rules</h3>
+                    <p>We document your Company Rulebook, voice guide, and approval guardrails with your point of contact.</p>
+                  </div>
+                  <div class="m-node">
+                    <div class="m-node-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg></div>
+                    <div class="m-node-step">Step 02</div>
+                    <h3>Set Up in Your Account</h3>
+                    <p>We configure each AI assistant inside your own private account and connect the tools your team already uses.</p>
+                  </div>
+                  <div class="m-node">
+                    <div class="m-node-circle"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><path d="m9 11 3 3L22 4"/></svg></div>
+                    <div class="m-node-step">Step 03</div>
+                    <h3>Approve, Fine-Tune &amp; Own</h3>
+                    <p>Your team approves real drafts, refines output with us, and keeps permanent ownership of every setup.</p>
+                  </div>
                 </div>
               </div>
             </section>
 
-            <!-- 6. EXPLORE LEVEL 9 VIRTUAL (WARM ALABASTER, OPEN 4-COLUMN EDITORIAL INDEX, ZERO BOXES) -->
+            <!-- 6. EXPLORE LEVEL 9 VIRTUAL (WARM ALABASTER, MODERN ICON-HEADED DIRECTORY) -->
             <section class="sec alabaster" id="explore">
               <div class="inner">
-                <p class="s-eyebrow">Explore Level 9 Virtual</p>
-                <h2 class="s-h2">Owned AI assistants, backed by full company operating depth.</h2>
-                <p class="s-sub">Start with Owned AI infrastructure, or pair it with Level 9 Virtual's Dedicated AI Operators, specialist teams, and Level 9 OS.</p>
+                <p class="s-eyebrow">Full Company Depth</p>
+                <h2 class="s-h2">Owned AI, backed by dedicated teams and Level 9 OS.</h2>
                 <div class="ed-explore">
                   <div class="ed-ex-col lead-col">
+                    <div class="ed-ex-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3"/></svg></div>
                     <div class="ed-ex-head">Owned AI</div>
-                    <div class="ed-ex-item" data-goto="2:team"><b>Owned AI Team Launch</b><span>Five custom AI assistants set up inside your own account over 60 days.</span></div>
-                    <div class="ed-ex-item" data-goto="2:shift"><b>Owned AI Assistants</b><span>Client-owned assistants built around your voice and approval rules.</span></div>
-                    <div class="ed-ex-item" data-goto="2:businesscheck"><b>60-Second Business Check</b><span>Executive diagnostic built strictly from your own numbers.</span></div>
+                    <div class="ed-ex-item" data-goto="2:team"><b>Owned AI Team Launch</b><span>Five custom assistants set up in your account over 60 days.</span></div>
+                    <div class="ed-ex-item" data-goto="2:shift"><b>Owned AI Assistants</b><span>Built around your voice and approval guardrails.</span></div>
+                    <div class="ed-ex-item" data-goto="2:businesscheck"><b>60-Second Business Check</b><span>Executive diagnostic using only your own numbers.</span></div>
                   </div>
                   <div class="ed-ex-col">
+                    <div class="ed-ex-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
                     <div class="ed-ex-head">Dedicated &amp; Managed</div>
-                    <div class="ed-ex-item"><b>Dedicated AI Operators</b><span>A real person from Level 9 Virtual who operates and fine-tunes your owned AI daily.</span></div>
-                    <div class="ed-ex-item"><b>Dedicated Team</b><span>An AI-enabled virtual assistant, fully managed, dedicated to your operations.</span></div>
-                    <div class="ed-ex-item"><b>Projects On Demand</b><span>Your own specialist team for recurring design, web, marketing, and admin projects.</span></div>
+                    <div class="ed-ex-item"><b>Dedicated AI Operators</b><span>A real person from Level 9 Virtual operating your AI daily.</span></div>
+                    <div class="ed-ex-item"><b>Dedicated Team</b><span>Fully managed AI-enabled virtual assistants for your team.</span></div>
+                    <div class="ed-ex-item"><b>Projects On Demand</b><span>Specialist bench for recurring design, web, and ops projects.</span></div>
                   </div>
                   <div class="ed-ex-col">
+                    <div class="ed-ex-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></div>
                     <div class="ed-ex-head">Capabilities &amp; Industries</div>
-                    <div class="ed-ex-item"><b>Our Capabilities</b><span>Full scope of executive, marketing, sales, and operations support.</span></div>
-                    <div class="ed-ex-item"><b>Home Services</b><span>Tailored workflows for HVAC, plumbing, roofing, and field service firms.</span></div>
-                    <div class="ed-ex-item"><b>Insurance</b><span>Back-office and policy-renewal support for agencies.</span></div>
-                    <div class="ed-ex-item"><b>Comparisons</b><span>How Level 9 Virtual compares to agencies and freelancers.</span></div>
+                    <div class="ed-ex-item"><b>Our Capabilities</b><span>Executive, marketing, sales, and operations support.</span></div>
+                    <div class="ed-ex-item"><b>Home Services</b><span>Workflows built for HVAC, plumbing, roofing, and trades.</span></div>
+                    <div class="ed-ex-item"><b>Insurance</b><span>Back-office and renewal support for agencies.</span></div>
+                    <div class="ed-ex-item"><b>Comparisons</b><span>How Level 9 Virtual compares to agencies.</span></div>
                   </div>
                   <div class="ed-ex-col">
+                    <div class="ed-ex-icon"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg></div>
                     <div class="ed-ex-head">Resources &amp; Company</div>
-                    <div class="ed-ex-item"><b>Level 9 OS</b><span>Our delegation and workflow operating system for clients.</span></div>
-                    <div class="ed-ex-item"><b>AI Playbooks &amp; Prompts</b><span>Tested operational workflows and prompt templates.</span></div>
+                    <div class="ed-ex-item"><b>Level 9 OS</b><span>Our delegation operating system for clients.</span></div>
+                    <div class="ed-ex-item"><b>AI Playbooks &amp; Prompts</b><span>Tested operational workflows and prompts.</span></div>
                     <div class="ed-ex-item"><b>Case Studies</b><span>Verified client stories in their own words.</span></div>
                     <div class="ed-ex-item"><b>About Us &amp; Leadership</b><span>Our executive team and company standards.</span></div>
                   </div>
@@ -922,19 +1140,19 @@ table.diff tr:last-child td{border-bottom:0}
               </div>
             </section>
 
-            <!-- 7. OWNERSHIP STANDARDS & CLOSING BAND (FULL-BLEED OBSIDIAN, ZERO BOXES) -->
-            <section class="sec obsidian" id="proof">
+            <!-- 7. FULL-BLEED OBSIDIAN CLOSING BAND (AMBIENT DEPTH, ICON PILLARS, ZERO BOXES) -->
+            <section class="sec obsidian hero-ambient" id="proof">
               <div class="inner">
                 <div class="ed-close-lead">
                   <p class="s-eyebrow">Standards &amp; Accountability</p>
                   <h2>Built to live inside your business, not inside ours.</h2>
-                  <p>Every AI system we set up belongs permanently to the business owner. Your account, your customer data, your voice, and your approval controls stay in your hands.</p>
+                  <p>Your account, your customer data, your voice, and your approval controls stay permanently in your hands.</p>
                 </div>
                 <div class="ed-pillars">
-                  <div class="ed-pillar"><b>Direct Account Ownership</b><span>Your AI account is billed directly in your name and stays yours permanently.</span></div>
-                  <div class="ed-pillar"><b>Transparent Permissions</b><span>We never lock you out of your own setup. You control access at all times.</span></div>
-                  <div class="ed-pillar"><b>Approval Guardrails</b><span>Drafts wait for your OK. Pricing, refunds, and legal items never send unattended.</span></div>
-                  <div class="ed-pillar"><b>Real Human Backing</b><span>Pair your owned AI with a Dedicated AI Operator or specialist team whenever you want hands-on support.</span></div>
+                  <div class="ed-pillar"><div class="ed-pillar-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="7.5" cy="15.5" r="5.5"/><path d="m21 2-9.6 9.6M15.5 7.5l3 3"/></svg></div><b>Direct Account Ownership</b><span>Billed directly in your name. Stays yours permanently.</span></div>
+                  <div class="ed-pillar"><div class="ed-pillar-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><b>Transparent Permissions</b><span>You control access to your workspace at all times.</span></div>
+                  <div class="ed-pillar"><div class="ed-pillar-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div><b>Approval Guardrails</b><span>Every draft waits for your OK before sending.</span></div>
+                  <div class="ed-pillar"><div class="ed-pillar-ico"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div><b>Real Human Backing</b><span>Pair your owned AI with a Dedicated AI Operator anytime.</span></div>
                 </div>
                 <div class="ed-close-cta" id="final">
                   <div>
@@ -1460,11 +1678,21 @@ table.diff tr:last-child td{border-bottom:0}
     html += '<div class="lbl">Your past-customer pool</div>';
     html += '<div class="big">' + money(r.pool) + '</div>';
     html += '<p class="formula">' + st.count.toLocaleString('en-US') + ' past customers who have not bought in 90 days or more x ' + money(st.sale) + ' average sale = ' + money(r.pool) + ' in repeat sales sitting in your own past customer list.' + rangeNote + '</p>';
+    if (opts && opts.mode === 'corporate') {
+      const p5 = Math.min(100, Math.max(12, Math.round((5 * st.sale) / Math.max(1, r.pool) * 100 * 3)));
+      const p10 = Math.min(100, Math.max(22, Math.round((10 * st.sale) / Math.max(1, r.pool) * 100 * 3)));
+      const p20 = Math.min(100, Math.max(36, Math.round((20 * st.sale) / Math.max(1, r.pool) * 100 * 3)));
+      html += '<div class="viz-bars">';
+      html += '<div class="viz-bar-row"><span>5 returning customers</span><b style="color:#fff">' + money(5 * st.sale) + '</b><div class="viz-track"><div class="viz-fill" style="width:' + p5 + '%"></div></div></div>';
+      html += '<div class="viz-bar-row"><span>10 returning customers</span><b style="color:#fff">' + money(10 * st.sale) + '</b><div class="viz-track"><div class="viz-fill" style="width:' + p10 + '%"></div></div></div>';
+      html += '<div class="viz-bar-row"><span>10 returning twice per year</span><b style="color:#fff">' + money(20 * st.sale) + ' per year</b><div class="viz-track"><div class="viz-fill" style="width:' + p20 + '%"></div></div></div>';
+      html += '</div>';
+    } else {
     html += '<div class="rows">';
     html += '<div class="rrow"><span>If 5 of those past customers bought once more</span><b>' + money(5 * st.sale) + '</b></div>';
     html += '<div class="rrow"><span>If 10 bought once more</span><b>' + money(10 * st.sale) + '</b></div>';
     html += '<div class="rrow"><span>If 10 bought twice per year</span><b>' + money(20 * st.sale) + ' per year</b></div>';
-    html += '</div>';
+    html += '</div>'; }
     html += '<div class="sliderRow"><label><span>Your own estimate: share of those past customers who buy once more</span><b style="color:#fff">' + st.ownPct + '%</b></label><input type="range" min="0" max="100" step="1" value="' + st.ownPct + '" data-ownpct></div>';
     html += '<div class="rrow"><span>' + own.toLocaleString('en-US') + ' past customers x ' + money(st.sale) + ', your own estimate</span><b>' + money(own * st.sale) + '</b></div>';
     if (r.open > 0) html += '<div class="openline">You also entered ' + money(r.open) + ' in unanswered quotes and unpaid invoices.</div>';
@@ -1675,6 +1903,18 @@ table.diff tr:last-child td{border-bottom:0}
   const dq = document.getElementById('demoQuotes');
   if (dp) dp.addEventListener('click', () => window.__mcDemo && window.__mcDemo('past'));
   if (dq) dq.addEventListener('click', () => window.__mcDemo && window.__mcDemo('quotes'));
+})();
+
+// Interactive 5-Assistant Visual Showcase (Slide 02)
+(function(){
+  const tabs = Array.from(document.querySelectorAll('.ai-tab'));
+  const panels = Array.from(document.querySelectorAll('[data-ai-panel]'));
+  if (!tabs.length) return;
+  tabs.forEach(t => t.addEventListener('click', () => {
+    const id = t.dataset.aiTab;
+    tabs.forEach(x => x.classList.toggle('active', x === t));
+    panels.forEach(p => p.style.display = p.dataset.aiPanel === id ? '' : 'none');
+  }));
 })();
 
 </script>
