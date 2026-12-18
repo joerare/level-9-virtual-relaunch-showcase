@@ -724,8 +724,1150 @@ table.diff tr:last-child td{border-bottom:0}
 }
 
 </style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style id="site-switcher-and-b-styles">
+/* ===== TOP-LEVEL ENTIRE-WEBSITE SWITCHER BAR ===== */
+.site-switcher-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 48px;
+  background: #0B0F15;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  z-index: 99999;
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  box-sizing: border-box;
+}
+.site-switcher-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #D9E0EA;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.site-switcher-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #D6B25E;
+  display: inline-block;
+}
+.site-switcher-pills {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255,255,255,0.06);
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.10);
+}
+.site-switch-btn {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  color: #B9C3D0;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 16px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.18s ease, color 0.18s ease;
+  white-space: nowrap;
+}
+.site-switch-btn:hover {
+  color: #FFFFFF;
+}
+.site-switch-btn.active {
+  background: #D6B25E;
+  color: #0B0F15;
+}
+.site-switcher-hint {
+  color: #9AA6B6;
+  font-size: 13px;
+  white-space: nowrap;
+}
+@media (max-width: 860px) {
+  .site-switcher-hint, .site-switcher-brand { display: none; }
+  .site-switcher-bar { justify-content: center; padding: 0 10px; }
+  .site-switch-btn { font-size: 13px; padding: 6px 12px; }
+}
+
+/* Offset Site A gracefully below the 48px switcher bar */
+body.mode-site-a {
+  padding-top: 48px;
+}
+body.mode-site-a #site-a-wrapper .topbar {
+  top: 48px !important;
+}
+body.mode-site-a #site-b-wrapper {
+  display: none !important;
+}
+html.mode-site-b {
+  height: auto !important;
+  overflow-y: auto !important;
+  overflow-x: clip !important;
+  background: #FDFBF7 !important;
+  scroll-behavior: smooth;
+}
+body.mode-site-b {
+  margin: 0;
+  padding: 48px 0 0 0;
+  background: #FDFBF7 !important;
+  color: #181D25 !important;
+  overflow-x: clip;
+  overflow-y: auto !important;
+  height: auto !important;
+}
+body.mode-site-b #site-a-wrapper {
+  display: none !important;
+}
+body.mode-site-b #site-b-wrapper {
+  display: block !important;
+}
+
+/* ===== SITE B: STORYBRAND + DIRECT RESPONSE STANDALONE WEBSITE ===== */
+#site-b-wrapper {
+  --sb-paper: #FDFBF7;
+  --sb-white: #FFFFFF;
+  --sb-linen: #F4EFE6;
+  --sb-ink: #11161D;
+  --sb-ink-soft: #2B3340;
+  --sb-muted: #555E6C;
+  --sb-gold: #8F6A1D;
+  --sb-gold-bright: #D6B25E;
+  --sb-gold-hover: #755514;
+  --sb-rule: #E4DDD0;
+  --sb-rule-dark: rgba(255,255,255,0.14);
+  --sb-serif: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --sb-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: var(--sb-sans);
+  color: var(--sb-ink);
+  background: var(--sb-paper);
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+#site-b-wrapper *, #site-b-wrapper *::before, #site-b-wrapper *::after {
+  box-sizing: border-box;
+}
+#site-b-wrapper img {
+  max-width: 100%;
+  display: block;
+}
+#site-b-wrapper a {
+  color: inherit;
+  text-decoration: none;
+}
+.sb-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+.sb-narrow {
+  max-width: 820px;
+}
+
+/* Header */
+.sb-header {
+  position: sticky;
+  top: 48px;
+  z-index: 900;
+  background: rgba(253, 251, 247, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.sb-logo {
+  display: inline-flex;
+  align-items: center;
+}
+.sb-logo img {
+  height: 36px;
+  width: auto;
+}
+.sb-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+.sb-nav-item {
+  position: relative;
+}
+.sb-nav-link {
+  appearance: none;
+  border: 0;
+  background: transparent;
+  font-family: var(--sb-sans);
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--sb-ink-soft);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 0;
+  transition: color 0.15s ease;
+}
+.sb-nav-link:hover {
+  color: var(--sb-ink);
+}
+.sb-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: -16px;
+  min-width: 520px;
+  background: var(--sb-white);
+  border: 1px solid var(--sb-rule);
+  border-radius: 10px;
+  box-shadow: 0 20px 50px rgba(17, 22, 29, 0.10);
+  padding: 24px;
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  z-index: 950;
+}
+.sb-dropdown.sb-dd-single {
+  min-width: 270px;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+.sb-nav-item.open .sb-dropdown {
+  display: grid;
+}
+.sb-dd-col-title {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sb-gold);
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-dd-link {
+  display: block;
+  padding: 8px 0;
+  border-radius: 6px;
+}
+.sb-dd-link strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sb-ink);
+  margin-bottom: 2px;
+}
+.sb-dd-link span {
+  display: block;
+  font-size: 13.5px;
+  color: var(--sb-muted);
+  line-height: 1.45;
+}
+.sb-dd-link:hover strong {
+  color: var(--sb-gold);
+}
+.sb-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.sb-signin {
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--sb-ink-soft);
+  white-space: nowrap;
+}
+.sb-signin:hover {
+  color: var(--sb-ink);
+}
+.sb-burger {
+  display: none;
+  appearance: none;
+  background: transparent;
+  border: 1px solid var(--sb-rule);
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-family: var(--sb-sans);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--sb-ink);
+  cursor: pointer;
+}
+.sb-mobile-drawer {
+  display: none;
+  background: var(--sb-white);
+  border-bottom: 1px solid var(--sb-rule);
+  padding: 20px 24px 28px;
+}
+.sb-header.mobile-open .sb-mobile-drawer {
+  display: block;
+}
+.sb-mobile-drawer a {
+  display: block;
+  padding: 10px 0;
+  font-size: 16px;
+  font-weight: 500;
+  border-bottom: 1px solid var(--sb-rule);
+}
+
+/* Buttons */
+.sb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--sb-sans);
+  font-size: 15.5px;
+  font-weight: 600;
+  padding: 14px 26px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease, border-color 0.18s ease;
+  white-space: nowrap;
+}
+#site-b-wrapper .sb-btn-primary, #site-b-wrapper a.sb-btn-primary {
+  background: var(--sb-ink);
+  color: #FFFFFF;
+}
+.sb-btn-primary:hover {
+  background: #232C38;
+  transform: translateY(-1px);
+}
+#site-b-wrapper .sb-btn-gold, #site-b-wrapper a.sb-btn-gold {
+  background: var(--sb-gold-bright);
+  color: #0E131A;
+}
+.sb-btn-gold:hover {
+  background: #E2C171;
+  transform: translateY(-1px);
+}
+.sb-btn-header {
+  padding: 11px 20px;
+  font-size: 14.5px;
+}
+.sb-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 15.5px;
+  font-weight: 600;
+  color: var(--sb-ink);
+  padding: 12px 4px;
+  border-bottom: 1.5px solid var(--sb-gold);
+  transition: color 0.15s ease;
+}
+.sb-text-link:hover {
+  color: var(--sb-gold);
+}
+
+/* Typography helpers */
+.sb-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sb-gold);
+  margin: 0 0 18px 0;
+}
+.sb-eyebrow-light {
+  color: var(--sb-gold-bright);
+}
+.sb-h1 {
+  font-family: var(--sb-serif);
+  font-size: clamp(40px, 4.6vw, 60px);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: var(--sb-ink);
+  margin: 0 0 24px 0;
+}
+.sb-h2 {
+  font-family: var(--sb-serif);
+  font-size: clamp(32px, 3.4vw, 46px);
+  font-weight: 500;
+  line-height: 1.14;
+  letter-spacing: -0.015em;
+  color: var(--sb-ink);
+  margin: 0 0 20px 0;
+}
+.sb-h2-light {
+  color: #F7F5F0;
+}
+.sb-lead {
+  font-size: 19px;
+  line-height: 1.62;
+  color: var(--sb-ink-soft);
+  margin: 0 0 32px 0;
+}
+.sb-lead-light {
+  color: #CBD3DE;
+}
+
+/* Section spacing */
+.sb-sec {
+  padding: 104px 0;
+}
+.sb-sec-paper { background: var(--sb-paper); }
+.sb-sec-white { background: var(--sb-white); }
+.sb-sec-linen { background: var(--sb-linen); }
+.sb-sec-dark {
+  background: var(--sb-ink);
+  color: #F5F3EE;
+}
+
+/* 2. HERO */
+.sb-hero {
+  padding: 72px 0 92px;
+  background: var(--sb-paper);
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-hero-grid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 64px;
+  align-items: center;
+}
+.sb-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+.sb-hero-proof {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding-top: 26px;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-hero-proof-item strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  margin-bottom: 4px;
+}
+.sb-hero-proof-item span {
+  display: block;
+  font-size: 14px;
+  color: var(--sb-muted);
+  line-height: 1.45;
+}
+.sb-photo-frame {
+  position: relative;
+}
+.sb-photo-frame img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 12px;
+}
+.sb-photo-caption {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 14px;
+  color: var(--sb-muted);
+  padding-top: 12px;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-photo-caption strong {
+  color: var(--sb-ink);
+  font-weight: 600;
+}
+
+/* 3. PROBLEM & STAKES */
+.sb-split {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 72px;
+  align-items: start;
+}
+.sb-split-rev {
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+}
+.sb-problem-list {
+  margin-top: 32px;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-problem-row {
+  display: grid;
+  grid-template-columns: 52px 1fr;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-problem-num {
+  font-family: var(--sb-serif);
+  font-size: 24px;
+  font-weight: 500;
+  color: var(--sb-gold);
+  line-height: 1.2;
+}
+.sb-problem-row h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  margin: 0 0 6px 0;
+  line-height: 1.3;
+}
+.sb-problem-row p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--sb-ink-soft);
+  line-height: 1.6;
+}
+.sb-pullquote {
+  margin-top: 32px;
+  padding-left: 24px;
+  border-left: 3px solid var(--sb-gold);
+  font-family: var(--sb-serif);
+  font-size: 23px;
+  line-height: 1.42;
+  color: var(--sb-ink);
+}
+
+/* 4. GUIDE & OWNED AI SHIFT */
+.sb-guide-pillars {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 36px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(17, 22, 29, 0.14);
+}
+.sb-guide-pillar strong {
+  display: block;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  margin-bottom: 6px;
+}
+.sb-guide-pillar p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--sb-ink-soft);
+  line-height: 1.55;
+}
+
+/* Comparison table on dark band */
+.sb-compare-table {
+  margin-top: 48px;
+  border-top: 1px solid var(--sb-rule-dark);
+}
+.sb-compare-head, .sb-compare-row {
+  display: grid;
+  grid-template-columns: 0.9fr 1.05fr 1.05fr;
+  gap: 32px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--sb-rule-dark);
+  align-items: start;
+}
+.sb-compare-head {
+  padding: 16px 0;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: #9BA7B8;
+}
+.sb-compare-head .sb-col-owned {
+  color: var(--sb-gold-bright);
+}
+.sb-compare-label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #F5F3EE;
+}
+.sb-compare-cell {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+.sb-compare-cell.rented {
+  color: #B4BECC;
+}
+.sb-compare-cell.owned {
+  color: #FFFFFF;
+  font-weight: 500;
+}
+.sb-mark {
+  width: 28px;
+  height: 28px;
+  min-width: 28px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 1px;
+}
+.sb-mark-x {
+  background: rgba(235, 110, 100, 0.14);
+  color: #F08A80;
+  border: 1px solid rgba(235, 110, 100, 0.30);
+}
+.sb-mark-check {
+  background: rgba(214, 178, 94, 0.16);
+  color: #E2C171;
+  border: 1px solid rgba(214, 178, 94, 0.42);
+}
+
+/* 5. 3-STEP PLAN */
+.sb-steps-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px;
+  margin: 52px 0 44px;
+  padding-top: 36px;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-step-num {
+  font-family: var(--sb-serif);
+  font-size: 46px;
+  font-weight: 400;
+  line-height: 1;
+  color: var(--sb-gold);
+  margin-bottom: 18px;
+}
+.sb-step h3 {
+  font-size: 21px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  margin: 0 0 12px 0;
+  line-height: 1.3;
+}
+.sb-step p {
+  margin: 0;
+  font-size: 16px;
+  color: var(--sb-ink-soft);
+  line-height: 1.6;
+}
+
+/* 6. FIVE OWNED AI ASSISTANTS (Editorial Interactive Switcher) */
+.sb-assist-layout {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 64px;
+  margin-top: 48px;
+  align-items: start;
+}
+.sb-assist-list {
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-assist-btn {
+  width: 100%;
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--sb-rule);
+  padding: 22px 16px 22px 0;
+  text-align: left;
+  cursor: pointer;
+  display: grid;
+  grid-template-columns: 44px 1fr auto;
+  gap: 14px;
+  align-items: center;
+  font-family: var(--sb-sans);
+  transition: background 0.15s ease, padding-left 0.15s ease;
+}
+.sb-assist-btn:hover {
+  padding-left: 8px;
+}
+.sb-assist-btn.active {
+  padding-left: 16px;
+  border-left: 3px solid var(--sb-gold);
+  background: var(--sb-paper);
+}
+.sb-assist-num {
+  font-family: var(--sb-serif);
+  font-size: 22px;
+  color: var(--sb-muted);
+}
+.sb-assist-btn.active .sb-assist-num {
+  color: var(--sb-gold);
+}
+.sb-assist-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  display: block;
+}
+.sb-assist-role {
+  font-size: 14px;
+  color: var(--sb-muted);
+  display: block;
+  margin-top: 2px;
+}
+.sb-assist-day {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--sb-gold);
+  white-space: nowrap;
+}
+.sb-assist-detail {
+  padding: 36px 40px;
+  background: var(--sb-paper);
+  border-top: 3px solid var(--sb-ink);
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-assist-detail-meta {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--sb-gold);
+  margin-bottom: 12px;
+}
+.sb-assist-detail h3 {
+  font-family: var(--sb-serif);
+  font-size: 32px;
+  font-weight: 500;
+  margin: 0 0 16px 0;
+  color: var(--sb-ink);
+  line-height: 1.2;
+}
+.sb-assist-detail p.sb-assist-summary {
+  font-size: 17px;
+  color: var(--sb-ink-soft);
+  margin: 0 0 28px 0;
+}
+.sb-assist-points {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 28px 0;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-assist-points li {
+  padding: 14px 0;
+  border-bottom: 1px solid var(--sb-rule);
+  font-size: 15.5px;
+  color: var(--sb-ink);
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+.sb-assist-points li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  min-width: 7px;
+  border-radius: 50%;
+  background: var(--sb-gold);
+  margin-top: 9px;
+}
+.sb-assist-guardrail {
+  font-size: 14.5px;
+  color: var(--sb-muted);
+  margin: 0;
+}
+.sb-assist-guardrail strong {
+  color: var(--sb-ink);
+}
+
+/* 7. INTERACTIVE 60-SECOND MONEY CHECK */
+.sb-calc-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 48px;
+  margin-top: 44px;
+  align-items: stretch;
+}
+.sb-calc-form {
+  background: var(--sb-white);
+  padding: 40px;
+  border-radius: 12px;
+  border: 1px solid var(--sb-rule);
+}
+.sb-field {
+  margin-bottom: 24px;
+}
+.sb-field:last-child {
+  margin-bottom: 0;
+}
+.sb-field label, .sb-field .sb-qlabel {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sb-ink);
+  margin-bottom: 8px;
+}
+.sb-input, .sb-select {
+  width: 100%;
+  font-family: var(--sb-sans);
+  font-size: 16px;
+  color: var(--sb-ink);
+  background: var(--sb-paper);
+  border: 1px solid #CFC7B8;
+  border-radius: 8px;
+  padding: 13px 15px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+.sb-input:focus, .sb-select:focus {
+  border-color: var(--sb-gold);
+  background: var(--sb-white);
+}
+.sb-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+.sb-choice-pill {
+  appearance: none;
+  background: var(--sb-paper);
+  border: 1px solid #CFC7B8;
+  color: var(--sb-ink-soft);
+  font-family: var(--sb-sans);
+  font-size: 13.5px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.sb-choice-pill:hover {
+  border-color: var(--sb-ink);
+  color: var(--sb-ink);
+}
+.sb-choice-pill.active {
+  background: var(--sb-ink);
+  border-color: var(--sb-ink);
+  color: #FFFFFF;
+}
+.sb-calc-results {
+  background: var(--sb-ink);
+  color: #F5F3EE;
+  padding: 40px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.sb-res-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+  color: var(--sb-gold-bright);
+  margin-bottom: 10px;
+}
+.sb-res-big {
+  font-family: var(--sb-serif);
+  font-size: clamp(44px, 4.4vw, 60px);
+  font-weight: 500;
+  line-height: 1.05;
+  color: #FFFFFF;
+  margin: 0 0 12px 0;
+}
+.sb-res-formula {
+  font-size: 15px;
+  color: #C3CCD9;
+  margin: 0 0 28px 0;
+  line-height: 1.55;
+}
+.sb-res-rows {
+  border-top: 1px solid var(--sb-rule-dark);
+  margin-bottom: 24px;
+}
+.sb-res-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--sb-rule-dark);
+  font-size: 15.5px;
+  color: #D2DAE6;
+}
+.sb-res-row strong {
+  color: #FFFFFF;
+  font-size: 17px;
+  white-space: nowrap;
+}
+.sb-slider-box {
+  padding: 18px 0 22px;
+  border-bottom: 1px solid var(--sb-rule-dark);
+  margin-bottom: 24px;
+}
+.sb-slider-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 14.5px;
+  color: #D2DAE6;
+  margin-bottom: 10px;
+}
+.sb-slider-top strong {
+  color: var(--sb-gold-bright);
+  font-size: 16px;
+}
+.sb-slider-box input[type="range"] {
+  width: 100%;
+  accent-color: #D6B25E;
+  cursor: pointer;
+}
+.sb-res-note {
+  font-size: 13.5px;
+  color: #9AA6B6;
+  margin: 14px 0 0 0;
+  line-height: 1.5;
+}
+
+/* 8. SUCCESS VS FAILURE + STANDARDS */
+.sb-wide-photo {
+  width: 100%;
+  aspect-ratio: 16 / 7;
+  object-fit: cover;
+  object-position: center 22%;
+  border-radius: 12px;
+  margin-bottom: 56px;
+}
+.sb-contrast-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 56px;
+  margin: 36px 0 64px;
+}
+.sb-contrast-col {
+  padding-top: 24px;
+  border-top: 2px solid var(--sb-rule);
+}
+.sb-contrast-col.sb-success-col {
+  border-top-color: var(--sb-gold);
+}
+.sb-contrast-col h3 {
+  font-family: var(--sb-serif);
+  font-size: 26px;
+  font-weight: 500;
+  margin: 0 0 18px 0;
+  color: var(--sb-ink);
+}
+.sb-contrast-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sb-contrast-col li {
+  padding: 11px 0;
+  border-bottom: 1px solid var(--sb-rule);
+  font-size: 16px;
+  color: var(--sb-ink-soft);
+}
+.sb-standards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  padding-top: 40px;
+  border-top: 1px solid var(--sb-rule);
+}
+.sb-standard-num {
+  font-family: var(--sb-serif);
+  font-size: 20px;
+  color: var(--sb-gold);
+  margin-bottom: 10px;
+}
+.sb-standard h4 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--sb-ink);
+  margin: 0 0 8px 0;
+}
+.sb-standard p {
+  margin: 0;
+  font-size: 15px;
+  color: var(--sb-muted);
+  line-height: 1.55;
+}
+
+/* 9. FINAL CTA, EXPLORE DIRECTORY & FOOTER */
+.sb-final-cta {
+  padding: 96px 0;
+  background: var(--sb-ink);
+  color: #FFFFFF;
+  text-align: center;
+}
+.sb-final-cta .sb-h2 {
+  color: #FFFFFF;
+  max-width: 780px;
+  margin: 0 auto 20px;
+}
+.sb-final-cta p {
+  font-size: 18px;
+  color: #C7D0DC;
+  max-width: 640px;
+  margin: 0 auto 36px;
+}
+
+.sb-directory {
+  padding: 80px 0;
+  background: var(--sb-paper);
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 36px;
+  margin-top: 36px;
+}
+.sb-dir-col h4 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--sb-gold);
+  margin: 0 0 16px 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--sb-rule);
+}
+.sb-dir-item {
+  display: block;
+  padding: 9px 0;
+}
+.sb-dir-item strong {
+  display: block;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--sb-ink);
+}
+.sb-dir-item span {
+  display: block;
+  font-size: 13.5px;
+  color: var(--sb-muted);
+  margin-top: 2px;
+  line-height: 1.45;
+}
+
+.sb-footer {
+  background: #0B0F15;
+  color: #B9C3D0;
+  padding: 72px 0 44px;
+}
+.sb-footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr repeat(5, 1fr);
+  gap: 32px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid rgba(255,255,255,0.10);
+}
+.sb-footer-brand img {
+  height: 34px;
+  width: auto;
+  margin-bottom: 18px;
+}
+.sb-footer-brand p {
+  font-size: 14px;
+  color: #9AA6B6;
+  line-height: 1.6;
+  margin: 0 0 18px 0;
+}
+.sb-footer-col h4 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #FFFFFF;
+  margin: 0 0 14px 0;
+}
+.sb-footer-col a {
+  display: block;
+  font-size: 14px;
+  color: #A7B3C2;
+  padding: 5px 0;
+  transition: color 0.15s ease;
+}
+.sb-footer-col a:hover {
+  color: var(--sb-gold-bright);
+}
+.sb-footer-bottom {
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13.5px;
+  color: #8895A6;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .sb-nav, .sb-header-actions { display: none; }
+  .sb-burger { display: inline-flex; }
+  .sb-hero-grid, .sb-split, .sb-split-rev, .sb-assist-layout, .sb-calc-grid, .sb-contrast-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .sb-steps-grid, .sb-guide-pillars {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+  .sb-standards-grid, .sb-dir-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sb-footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .sb-compare-head { display: none; }
+  .sb-compare-row { grid-template-columns: 1fr; gap: 14px; }
+}
+@media (max-width: 640px) {
+  .sb-container, .sb-header-inner { padding: 0 20px; }
+  .sb-sec { padding: 72px 0; }
+  .sb-hero-proof, .sb-standards-grid, .sb-dir-grid, .sb-footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .sb-calc-form, .sb-calc-results, .sb-assist-detail {
+    padding: 26px 22px;
+  }
+}
+</style>
 </head>
-<body>
+<body class="mode-site-b">
+<script>window.__initialSiteHash = location.hash || "";</script>
+<div class="site-switcher-bar" id="siteSwitcherBar" role="region" aria-label="Website Version Switcher">
+  <div class="site-switcher-brand">
+    <span class="site-switcher-dot"></span>
+    <span>Level 9 Virtual Website Comparison</span>
+  </div>
+  <div class="site-switcher-pills" role="tablist" aria-label="Choose website version">
+    <button type="button" class="site-switch-btn" id="btnSiteA" role="tab" aria-selected="false">Site A: Current Showcase</button>
+    <button type="button" class="site-switch-btn active" id="btnSiteB" role="tab" aria-selected="true">Site B: StoryBrand + Direct Response</button>
+  </div>
+  <div class="site-switcher-hint">Switch full websites anytime</div>
+</div>
+
+<div id="site-a-wrapper">
+
 
 <div class="deck">
   <header class="topbar">
@@ -1994,5 +3136,947 @@ table.diff tr:last-child td{border-bottom:0}
 })();
 
 </script>
+
+</div>
+
+<div id="site-b-wrapper">
+  <!-- 1. CLEAN HUMAN HEADER -->
+  <header class="sb-header" id="sbHeader">
+    <div class="sb-header-inner">
+      <a href="#sb-top" class="sb-logo" aria-label="Level 9 Virtual Home">
+        <img src="assets/l9v-logo-dark.png" alt="Level 9 Virtual">
+      </a>
+
+      <nav class="sb-nav" aria-label="Primary navigation">
+        <div class="sb-nav-item" data-sb-menu="solutions">
+          <button type="button" class="sb-nav-link" aria-expanded="false">Solutions <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="sb-dropdown">
+            <div>
+              <p class="sb-dd-col-title">Owned AI</p>
+              <a href="#sb-assistants" class="sb-dd-link">
+                <strong>Owned AI Team Launch</strong>
+                <span>5 AI assistants built in your own account over 60 days.</span>
+              </a>
+              <a href="#sb-assistants" class="sb-dd-link">
+                <strong>Owned AI Assistants</strong>
+                <span>Chief of Staff, Sales, Marketing, Operations, and Finance.</span>
+              </a>
+              <a href="#sb-money-check" class="sb-dd-link">
+                <strong>60-Second Money Check</strong>
+                <span>See what is sitting inside your past customer list.</span>
+              </a>
+            </div>
+            <div>
+              <p class="sb-dd-col-title">Managed Services</p>
+              <a href="#sb-guide" class="sb-dd-link">
+                <strong>Dedicated AI Operators</strong>
+                <span>Real specialists who run and refine your AI assistants.</span>
+              </a>
+              <a href="#sb-directory" class="sb-dd-link">
+                <strong>Dedicated Team</strong>
+                <span>Your own AI-enabled virtual assistant, fully managed.</span>
+              </a>
+              <a href="#sb-directory" class="sb-dd-link">
+                <strong>Projects On Demand</strong>
+                <span>Specialist execution without adding full-time payroll.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sb-nav-item" data-sb-menu="resources">
+          <button type="button" class="sb-nav-link" aria-expanded="false">Resources <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="sb-dropdown sb-dd-single">
+            <div>
+              <a href="#sb-money-check" class="sb-dd-link">
+                <strong>60-Second Money Check</strong>
+                <span>Calculate your past-customer pool using your own numbers.</span>
+              </a>
+              <a href="#sb-plan" class="sb-dd-link">
+                <strong>How the 60-Day Rollout Works</strong>
+                <span>Step-by-step look at setup, training, and daily approvals.</span>
+              </a>
+              <a href="#sb-directory" class="sb-dd-link">
+                <strong>AI Playbooks &amp; Level 9 OS</strong>
+                <span>Guides, prompt libraries, and operator workflows.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="sb-nav-item" data-sb-menu="company">
+          <button type="button" class="sb-nav-link" aria-expanded="false">Company <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2.5 4.5L6 8l3.5-3.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <div class="sb-dropdown sb-dd-single">
+            <div>
+              <a href="#sb-guide" class="sb-dd-link">
+                <strong>About Level 9 Virtual</strong>
+                <span>Why we build owned AI backed by real human operators.</span>
+              </a>
+              <a href="#sb-standards" class="sb-dd-link">
+                <strong>Ownership Standards</strong>
+                <span>Your account, your customer records, and your final say.</span>
+              </a>
+              <a href="#sb-footer" class="sb-dd-link">
+                <strong>Contact &amp; Leadership</strong>
+                <span>Connect with our team or explore careers.</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <a href="#sb-money-check" class="sb-nav-link">Pricing</a>
+      </nav>
+
+      <div class="sb-header-actions">
+        <a href="#sb-footer" class="sb-signin">Sign in to OS</a>
+        <a href="#sb-money-check" class="sb-btn sb-btn-primary sb-btn-header">Run the 60-Second Money Check</a>
+      </div>
+
+      <button type="button" class="sb-burger" id="sbBurger" aria-expanded="false">Menu</button>
+    </div>
+
+    <div class="sb-mobile-drawer" id="sbMobileDrawer">
+      <a href="#sb-problem">The Problem</a>
+      <a href="#sb-guide">Why Level 9 Virtual</a>
+      <a href="#sb-plan">How It Works</a>
+      <a href="#sb-assistants">The 5 AI Assistants</a>
+      <a href="#sb-money-check">60-Second Money Check</a>
+      <a href="#sb-directory">Explore All Services</a>
+    </div>
+  </header>
+
+  <main id="sb-top">
+    <!-- 2. HERO (STORYBRAND GRUNT TEST + DIRECT RESPONSE HOOK) -->
+    <section class="sb-hero">
+      <div class="sb-container">
+        <div class="sb-hero-grid">
+          <div>
+            <p class="sb-eyebrow">Level 9 Virtual · Owned AI Systems</p>
+            <h1 class="sb-h1">Stop Letting Good Customers Go Cold While You Run Everything Yourself.</h1>
+            <p class="sb-lead">We build and set up 5 AI assistants inside your own business account in 60 days, backed by real Level 9 Virtual AI Operators. You approve every outgoing message, you keep every customer record, and you own the entire system permanently.</p>
+            <div class="sb-hero-actions">
+              <a href="#sb-money-check" class="sb-btn sb-btn-primary">Run the 60-Second Money Check</a>
+              <a href="#sb-plan" class="sb-text-link">See how the 60-day rollout works &rarr;</a>
+            </div>
+            <div class="sb-hero-proof">
+              <div class="sb-hero-proof-item">
+                <strong>100% Owned by You</strong>
+                <span>Built in your own account, never rented from an agency.</span>
+              </div>
+              <div class="sb-hero-proof-item">
+                <strong>Owner Approval First</strong>
+                <span>Every customer draft waits for your tap before sending.</span>
+              </div>
+              <div class="sb-hero-proof-item">
+                <strong>Real Human Backing</strong>
+                <span>Supported by managed Level 9 Virtual AI Operators.</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-photo-frame">
+            <img src="assets/sb-hero-owner.jpg" alt="Local business owner calmly reviewing his morning brief in a sunlit office">
+            <div class="sb-photo-caption">
+              <strong>Built inside your own account.</strong>
+              <span>Run in your voice, backed by real people.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE PROBLEM & STAKES -->
+    <section class="sb-sec sb-sec-white" id="sb-problem">
+      <div class="sb-container">
+        <div class="sb-split">
+          <div class="sb-photo-frame">
+            <img src="assets/sb-problem-overwhelm.jpg" alt="Busy business owner sitting at a desk piled with estimates and folders late in the afternoon">
+            <div class="sb-photo-caption">
+              <strong>Every business hits this ceiling.</strong>
+              <span>Growth stalls when follow-up waits on the owner.</span>
+            </div>
+          </div>
+
+          <div>
+            <p class="sb-eyebrow">The Real Cost of Waiting</p>
+            <h2 class="sb-h2">When follow-up depends on your free time, good revenue slips quietly out the door.</h2>
+            <p class="sb-lead" style="margin-bottom:0;">You built a real business by doing great work. Yet when the week gets busy, the highest-margin money in your company is usually the first thing left untouched.</p>
+
+            <div class="sb-problem-list">
+              <div class="sb-problem-row">
+                <div class="sb-problem-num">01</div>
+                <div>
+                  <h3>Past customers and open quotes go quiet.</h3>
+                  <p>People who already paid and trusted you rarely leave because they are unhappy. They simply forget to rebook, and open quotes cool off while you are focused on today's work.</p>
+                </div>
+              </div>
+              <div class="sb-problem-row">
+                <div class="sb-problem-num">02</div>
+                <div>
+                  <h3>You are still the bottleneck in your own company.</h3>
+                  <p>Inbox triage, quote follow-ups, review requests, and weekly numbers wait for you to find an extra hour at night or on the weekend.</p>
+                </div>
+              </div>
+              <div class="sb-problem-row">
+                <div class="sb-problem-num">03</div>
+                <div>
+                  <h3>Rented agency software traps your business.</h3>
+                  <p>Most AI agencies charge monthly fees to run tools inside their own accounts. The day you stop paying the retainer, your setup and workflows disappear.</p>
+                </div>
+              </div>
+            </div>
+
+            <blockquote class="sb-pullquote">You do not need another software subscription to babysit. You deserve an AI team you own outright, built around how your business actually runs.</blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4A. THE GUIDE (EMPATHY + AUTHORITY) -->
+    <section class="sb-sec sb-sec-linen" id="sb-guide">
+      <div class="sb-container">
+        <div class="sb-split sb-split-rev">
+          <div>
+            <p class="sb-eyebrow">Your Guide</p>
+            <h2 class="sb-h2">You should not have to become an AI engineer, and you should not have to rent your future from an agency.</h2>
+            <p class="sb-lead" style="margin-bottom:20px;">Business owners tell us the same thing every week. They know AI can take hours of follow-up and daily admin off their plate, yet they do not have time to piece tools together or chase another monthly agency retainer.</p>
+            <p style="margin:0;color:var(--sb-ink-soft);">Level 9 Virtual bridges the gap. We build all 5 AI assistants directly inside your own business account using your Company Rulebook, and we back the entire system with real, managed Dedicated AI Operators so nothing breaks and nothing goes out without your approval.</p>
+
+            <div class="sb-guide-pillars">
+              <div class="sb-guide-pillar">
+                <strong>Your Own Account</strong>
+                <p>Every assistant, prompt, and customer record stays under your login and your ownership.</p>
+              </div>
+              <div class="sb-guide-pillar">
+                <strong>Real AI Operators</strong>
+                <p>Trained Level 9 Virtual specialists support your setup and keep daily jobs running smoothly.</p>
+              </div>
+              <div class="sb-guide-pillar">
+                <strong>Company Rulebook</strong>
+                <p>Written in your tone, pricing, and policies so every draft sounds like your best person.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="sb-photo-frame">
+            <img src="assets/sb-guide-operator.jpg" alt="Level 9 Virtual Dedicated AI Operator smiling naturally at a bright desk with her laptop">
+            <div class="sb-photo-caption">
+              <strong>Real people behind your owned AI.</strong>
+              <span>Managed Dedicated AI Operators ready when you need them.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4B. THE OWNED AI SHIFT (RENTED VS OWNED COMPARISON) -->
+    <section class="sb-sec sb-sec-dark" id="sb-shift">
+      <div class="sb-container">
+        <div class="sb-narrow">
+          <p class="sb-eyebrow sb-eyebrow-light">The Owned AI Shift</p>
+          <h2 class="sb-h2 sb-h2-light">Rented agency software vanishes the day you stop paying. Owned AI stays an asset on your books.</h2>
+          <p class="sb-lead sb-lead-light" style="margin-bottom:0;">See the difference between renting a black-box agency tool and owning your 5 AI assistants outright.</p>
+        </div>
+
+        <div class="sb-compare-table">
+          <div class="sb-compare-head">
+            <div>What Matters</div>
+            <div>Rented Agency Software</div>
+            <div class="sb-col-owned">Level 9 Virtual Owned AI</div>
+          </div>
+
+          <div class="sb-compare-row">
+            <div class="sb-compare-label">Where the system lives</div>
+            <div class="sb-compare-cell rented"><span class="sb-mark sb-mark-x"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Hosted inside the agency's account under their login and control.</span></div>
+            <div class="sb-compare-cell owned"><span class="sb-mark sb-mark-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.8 7.3L5.6 10.1L11.2 4.1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Built and set up directly inside your own business account.</span></div>
+          </div>
+
+          <div class="sb-compare-row">
+            <div class="sb-compare-label">If you pause or leave</div>
+            <div class="sb-compare-cell rented"><span class="sb-mark sb-mark-x"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Your workflows shut off and you start back at zero.</span></div>
+            <div class="sb-compare-cell owned"><span class="sb-mark sb-mark-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.8 7.3L5.6 10.1L11.2 4.1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>You keep all 5 AI assistants and your Company Rulebook permanently.</span></div>
+          </div>
+
+          <div class="sb-compare-row">
+            <div class="sb-compare-label">Outgoing customer messages</div>
+            <div class="sb-compare-cell rented"><span class="sb-mark sb-mark-x"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Generic automated blasts sent without your eyes on them.</span></div>
+            <div class="sb-compare-cell owned"><span class="sb-mark sb-mark-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.8 7.3L5.6 10.1L11.2 4.1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Every draft is written in your voice and waits for your approval first.</span></div>
+          </div>
+
+          <div class="sb-compare-row">
+            <div class="sb-compare-label">Human support</div>
+            <div class="sb-compare-cell rented"><span class="sb-mark sb-mark-x"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Slow support tickets with people who do not know your business.</span></div>
+            <div class="sb-compare-cell owned"><span class="sb-mark sb-mark-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.8 7.3L5.6 10.1L11.2 4.1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Backed by real Level 9 Virtual Dedicated AI Operators who know your rules.</span></div>
+          </div>
+
+          <div class="sb-compare-row">
+            <div class="sb-compare-label">Your customer list</div>
+            <div class="sb-compare-cell rented"><span class="sb-mark sb-mark-x"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M3.5 3.5l7 7m0-7l-7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>Trapped inside a proprietary tool you have to migrate away from.</span></div>
+            <div class="sb-compare-cell owned"><span class="sb-mark sb-mark-check"><svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true"><path d="M2.8 7.3L5.6 10.1L11.2 4.1" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Works cleanly with your existing customer records and calendar.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. THE 3-STEP PLAN (HOW IT WORKS) -->
+    <section class="sb-sec sb-sec-paper" id="sb-plan">
+      <div class="sb-container">
+        <div class="sb-narrow">
+          <p class="sb-eyebrow">The 3-Step Plan</p>
+          <h2 class="sb-h2">A clear path to owning your AI team in 60 days.</h2>
+          <p class="sb-lead" style="margin-bottom:0;">No heavy tech projects and no disruption to your crew. We roll out one assistant every two weeks so each job proves itself before we add the next.</p>
+        </div>
+
+        <div class="sb-steps-grid">
+          <div class="sb-step">
+            <div class="sb-step-num">01</div>
+            <h3>Run the 60-Second Money Check</h3>
+            <p>Enter your average sale and quiet past-customer count below. You will see the exact repeat-sale pool already sitting inside your own customer records.</p>
+          </div>
+          <div class="sb-step">
+            <div class="sb-step-num">02</div>
+            <h3>We Build and Set Up Your 5 Owned AI Assistants</h3>
+            <p>We write your Company Rulebook and set up all 5 assistants inside your own account over 60 days, starting with your Chief of Staff on Day 1.</p>
+          </div>
+          <div class="sb-step">
+            <div class="sb-step-num">03</div>
+            <h3>Approve Messages Daily While Your System Runs</h3>
+            <p>Spend a few minutes each morning approving drafts in your voice while your team or a Dedicated AI Operator keeps every job moving.</p>
+          </div>
+        </div>
+
+        <div>
+          <a href="#sb-money-check" class="sb-btn sb-btn-primary">Run the 60-Second Money Check</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. WHAT YOU OWN (THE 5 AI ASSISTANTS) -->
+    <section class="sb-sec sb-sec-white" id="sb-assistants">
+      <div class="sb-container">
+        <div class="sb-narrow">
+          <p class="sb-eyebrow">What You Own</p>
+          <h2 class="sb-h2">Five owned AI assistants rolled out over 60 days, each doing real weekly work.</h2>
+          <p class="sb-lead" style="margin-bottom:0;">Select any assistant below to see the exact jobs it handles inside your account and how you stay in complete control.</p>
+        </div>
+
+        <div class="sb-assist-layout">
+          <div class="sb-assist-list" role="tablist" aria-label="Five Owned AI Assistants">
+            <button type="button" class="sb-assist-btn active" data-sb-assist="0" role="tab" aria-selected="true">
+              <span class="sb-assist-num">01</span>
+              <span>
+                <span class="sb-assist-name">Chief of Staff</span>
+                <span class="sb-assist-role">Daily owner brief, inbox priorities, and decision prep</span>
+              </span>
+              <span class="sb-assist-day">Day 1</span>
+            </button>
+            <button type="button" class="sb-assist-btn" data-sb-assist="1" role="tab" aria-selected="false">
+              <span class="sb-assist-num">02</span>
+              <span>
+                <span class="sb-assist-name">Sales Assistant</span>
+                <span class="sb-assist-role">Past-customer reactivation and open quote follow-up</span>
+              </span>
+              <span class="sb-assist-day">Day 15</span>
+            </button>
+            <button type="button" class="sb-assist-btn" data-sb-assist="2" role="tab" aria-selected="false">
+              <span class="sb-assist-num">03</span>
+              <span>
+                <span class="sb-assist-name">Marketing Assistant</span>
+                <span class="sb-assist-role">Review requests, local campaigns, and seasonal offers</span>
+              </span>
+              <span class="sb-assist-day">Day 29</span>
+            </button>
+            <button type="button" class="sb-assist-btn" data-sb-assist="3" role="tab" aria-selected="false">
+              <span class="sb-assist-num">04</span>
+              <span>
+                <span class="sb-assist-name">Operations Assistant</span>
+                <span class="sb-assist-role">Job checklists, customer updates, and SOP tracking</span>
+              </span>
+              <span class="sb-assist-day">Day 43</span>
+            </button>
+            <button type="button" class="sb-assist-btn" data-sb-assist="4" role="tab" aria-selected="false">
+              <span class="sb-assist-num">05</span>
+              <span>
+                <span class="sb-assist-name">Finance Assistant</span>
+                <span class="sb-assist-role">Unpaid invoice reminders and weekly cash visibility</span>
+              </span>
+              <span class="sb-assist-day">Day 57</span>
+            </button>
+          </div>
+
+          <div class="sb-assist-detail" id="sbAssistPanel">
+            <!-- Populated dynamically by JS; initial Chief of Staff content rendered server-side -->
+            <div class="sb-assist-detail-meta">Delivered on Day 1 · Built Inside Your Account</div>
+            <h3>Chief of Staff Assistant</h3>
+            <p class="sb-assist-summary">Starts your morning with one clear summary of what actually needs your attention, so you stop digging through email threads and scattered messages.</p>
+            <ul class="sb-assist-points">
+              <li>Sorts incoming owner messages and surfaces urgent customer or team items first.</li>
+              <li>Prepares plain-English reply drafts written from your Company Rulebook.</li>
+              <li>Summarizes open commitments and calendar priorities before your day starts.</li>
+            </ul>
+            <p class="sb-assist-guardrail"><strong>Your control:</strong> Nothing is ever sent without your explicit approval.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. INTERACTIVE 60-SECOND MONEY CHECK -->
+    <section class="sb-sec sb-sec-linen" id="sb-money-check">
+      <div class="sb-container">
+        <div class="sb-narrow">
+          <p class="sb-eyebrow">60-Second Money Check</p>
+          <h2 class="sb-h2">See what is sitting inside your past customer list in 60 seconds.</h2>
+          <p class="sb-lead" style="margin-bottom:0;">Plug in your own numbers below. Every figure on the right comes strictly from your own customer records, with zero inflated projections and no sales call required.</p>
+        </div>
+
+        <div class="sb-calc-grid">
+          <div class="sb-calc-form">
+            <div class="sb-field">
+              <label for="sbIndustry">1. Business type</label>
+              <select id="sbIndustry" class="sb-select" aria-label="Business industry">
+                <optgroup label="Home &amp; Field Services">
+                  <option value="hvac">HVAC, Plumbing &amp; Electrical</option>
+                  <option value="roofing">Roofing, Remodeling &amp; Contracting</option>
+                  <option value="landscaping">Landscaping, Pest &amp; Home Maintenance</option>
+                </optgroup>
+                <optgroup label="Health, Wellness &amp; Aesthetics">
+                  <option value="medspa">Med Spa &amp; Aesthetics</option>
+                  <option value="dental">Dental, Chiropractic &amp; Medical Practice</option>
+                  <option value="fitness">Fitness, Coaching &amp; Wellness Studio</option>
+                </optgroup>
+                <optgroup label="Automotive &amp; Local Retail">
+                  <option value="auto">Auto Repair, Detailing &amp; Tire Shop</option>
+                  <option value="retail">Local Retail, Showroom &amp; Hospitality</option>
+                </optgroup>
+                <optgroup label="Professional &amp; B2B Services">
+                  <option value="agency">Marketing, Creative &amp; Digital Agency</option>
+                  <option value="consulting">Consulting, Coaching &amp; Advisory</option>
+                  <option value="legal">Law Firm &amp; Legal Services</option>
+                  <option value="accounting">Accounting, Tax &amp; CPA Firm</option>
+                  <option value="insurance">Insurance, Mortgage &amp; Financial Services</option>
+                  <option value="realestate">Real Estate Team &amp; Property Management</option>
+                </optgroup>
+                <optgroup label="Online &amp; Other">
+                  <option value="ecommerce">E-Commerce &amp; Direct-to-Consumer</option>
+                  <option value="saas">B2B Software &amp; Technology</option>
+                  <option value="other">Other Service or Product Business</option>
+                </optgroup>
+              </select>
+            </div>
+
+            <div class="sb-field">
+              <label for="sbAvgSale">2. Average sale per visit or job ($)</label>
+              <input id="sbAvgSale" class="sb-input" type="number" min="1" step="1" value="485" inputmode="decimal">
+            </div>
+
+            <div class="sb-field">
+              <label for="sbQuietCount">3. Past customers quiet for 90+ days</label>
+              <input id="sbQuietCount" class="sb-input" type="number" min="1" step="1" value="250" inputmode="numeric">
+              <div class="sb-pill-row" id="sbCountPills">
+                <button type="button" class="sb-choice-pill" data-sb-count="50">50+</button>
+                <button type="button" class="sb-choice-pill" data-sb-count="150">150+</button>
+                <button type="button" class="sb-choice-pill active" data-sb-count="250">250+</button>
+                <button type="button" class="sb-choice-pill" data-sb-count="500">500+</button>
+                <button type="button" class="sb-choice-pill" data-sb-count="1000">1,000+</button>
+              </div>
+            </div>
+
+            <div class="sb-field">
+              <span class="sb-qlabel">4. Do you also have open quotes or unpaid invoices?</span>
+              <div class="sb-pill-row" id="sbQuotesToggle">
+                <button type="button" class="sb-choice-pill active" data-sb-quotes="no">No, just past customers</button>
+                <button type="button" class="sb-choice-pill" data-sb-quotes="yes">Yes, include open quotes</button>
+              </div>
+            </div>
+
+            <div class="sb-field" id="sbOpenQuotesWrap" style="display:none;">
+              <label for="sbOpenQuotesAmt">Estimated total of open quotes not yet closed ($)</label>
+              <input id="sbOpenQuotesAmt" class="sb-input" type="number" min="0" step="100" value="18500" inputmode="decimal">
+            </div>
+          </div>
+
+          <div class="sb-calc-results" aria-live="polite">
+            <div>
+              <div class="sb-res-eyebrow">Your Past-Customer Pool</div>
+              <div class="sb-res-big" id="sbResPool">$121,250</div>
+              <p class="sb-res-formula" id="sbResFormula">250 past customers quiet for 90+ days x $485 average sale = $121,250 in repeat sales sitting inside your own customer list.</p>
+
+              <div class="sb-res-rows">
+                <div class="sb-res-row">
+                  <span>If 5 past customers buy once more</span>
+                  <strong id="sbRes5">$2,425</strong>
+                </div>
+                <div class="sb-res-row">
+                  <span>If 10 past customers buy once more</span>
+                  <strong id="sbRes10">$4,850</strong>
+                </div>
+                <div class="sb-res-row">
+                  <span>If 10 return twice per year</span>
+                  <strong id="sbRes20">$9,700 per year</strong>
+                </div>
+                <div class="sb-res-row" id="sbResQuotesRow" style="display:none;">
+                  <span>Plus open quotes waiting on follow-up</span>
+                  <strong id="sbResQuotesVal">$18,500</strong>
+                </div>
+              </div>
+
+              <div class="sb-slider-box">
+                <div class="sb-slider-top">
+                  <span>Your own estimate: share who buy once more</span>
+                  <strong id="sbSliderPctLabel">10%</strong>
+                </div>
+                <input type="range" id="sbOwnSlider" min="1" max="50" step="1" value="10" aria-label="Estimated percentage of past customers who buy once more">
+                <div class="sb-res-row" style="border-bottom:0;padding:12px 0 0 0;">
+                  <span id="sbOwnCalcLabel">25 past customers x $485</span>
+                  <strong id="sbOwnCalcVal" style="color:var(--sb-gold-bright);">$12,125</strong>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <a href="#sb-final-cta" class="sb-btn sb-btn-gold" style="width:100%;">See How We Set Up Your 5 Owned AI Assistants</a>
+              <p class="sb-res-note">Calculated strictly from the numbers you entered above. No assumptions or guaranteed conversion rates are added.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. SUCCESS VS FAILURE + OWNERSHIP STANDARDS -->
+    <section class="sb-sec sb-sec-paper" id="sb-standards">
+      <div class="sb-container">
+        <img src="assets/sb-success-freedom.jpg" alt="Relaxed business owner stepping outside into late afternoon sunlight with a coffee cup" class="sb-wide-photo">
+
+        <div class="sb-narrow">
+          <p class="sb-eyebrow">What Changes in 60 Days</p>
+          <h2 class="sb-h2">Sixty days from now, your business can follow up like clockwork without waiting on your free time.</h2>
+        </div>
+
+        <div class="sb-contrast-grid">
+          <div class="sb-contrast-col">
+            <h3>If nothing changes</h3>
+            <ul>
+              <li>Past customers continue going quiet after 90 days.</li>
+              <li>Open quotes cool off whenever your week gets busy.</li>
+              <li>You keep paying monthly fees for tools you never own, or you keep doing admin yourself after hours.</li>
+            </ul>
+          </div>
+          <div class="sb-contrast-col sb-success-col">
+            <h3>When you own your 5 AI assistants</h3>
+            <ul>
+              <li>Every quiet past customer and open quote gets timely follow-up written in your own voice.</li>
+              <li>You approve clean drafts in minutes each morning instead of starting from a blank screen.</li>
+              <li>You own a permanent company system backed by real Level 9 Virtual AI Operators.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="sb-standards-grid">
+          <div class="sb-standard">
+            <div class="sb-standard-num">01</div>
+            <h4>Built in Your Account</h4>
+            <p>Every assistant and workflow lives inside your own business account from Day 1.</p>
+          </div>
+          <div class="sb-standard">
+            <div class="sb-standard-num">02</div>
+            <h4>Approval on Every Send</h4>
+            <p>Nothing goes out to a customer or prospect without your explicit sign-off.</p>
+          </div>
+          <div class="sb-standard">
+            <div class="sb-standard-num">03</div>
+            <h4>Your Company Rulebook</h4>
+            <p>Trained on your pricing, tone, and service standards so every draft sounds like you.</p>
+          </div>
+          <div class="sb-standard">
+            <div class="sb-standard-num">04</div>
+            <h4>Backed by Real Operators</h4>
+            <p>Level 9 Virtual Dedicated AI Operators support your system so you are never on your own.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. FINAL DIRECT-RESPONSE CTA BAND -->
+    <section class="sb-final-cta" id="sb-final-cta">
+      <div class="sb-container">
+        <p class="sb-eyebrow sb-eyebrow-light">Start With Your Own Numbers</p>
+        <h2 class="sb-h2">Find out what is sitting inside your past customer list in 60 seconds.</h2>
+        <p>Run the 60-Second Money Check with your real average sale and customer count, then see how we build and set up your 5 owned AI assistants over 60 days.</p>
+        <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
+      </div>
+    </section>
+
+    <!-- FULL COMPANY DIRECTORY (NO ADMIN TAKEOVER OR REVENUE RECOVERY) -->
+    <section class="sb-directory" id="sb-directory">
+      <div class="sb-container">
+        <p class="sb-eyebrow">Explore Level 9 Virtual</p>
+        <h2 class="sb-h2" style="margin-bottom:10px;">Owned AI assistants, backed by a full operational team.</h2>
+        <p style="margin:0;color:var(--sb-muted);max-width:680px;">Start with your owned AI system, or pair it with our managed virtual assistant teams and specialist project execution.</p>
+
+        <div class="sb-dir-grid">
+          <div class="sb-dir-col">
+            <h4>Owned AI Assistants</h4>
+            <a href="#sb-money-check" class="sb-dir-item">
+              <strong>60-Second Money Check</strong>
+              <span>Calculate your past-customer pool using your own numbers.</span>
+            </a>
+            <a href="#sb-assistants" class="sb-dir-item">
+              <strong>Owned AI Team Launch</strong>
+              <span>5 owned AI assistants built in your account over 60 days.</span>
+            </a>
+            <a href="#sb-plan" class="sb-dir-item">
+              <strong>How the Rollout Works</strong>
+              <span>Day 1 through Day 60 setup, rulebook, and approvals.</span>
+            </a>
+          </div>
+
+          <div class="sb-dir-col">
+            <h4>Managed Services</h4>
+            <a href="#sb-guide" class="sb-dir-item">
+              <strong>Dedicated AI Operators</strong>
+              <span>Trained specialists who run and refine your owned AI jobs.</span>
+            </a>
+            <a href="#sb-footer" class="sb-dir-item">
+              <strong>Dedicated Team</strong>
+              <span>Your own AI-enabled virtual assistant, fully managed.</span>
+            </a>
+            <a href="#sb-footer" class="sb-dir-item">
+              <strong>Projects On Demand</strong>
+              <span>Specialist execution without hiring full-time staff.</span>
+            </a>
+          </div>
+
+          <div class="sb-dir-col">
+            <h4>Capabilities &amp; Resources</h4>
+            <a href="#sb-money-check" class="sb-dir-item">
+              <strong>Home &amp; Field Services</strong>
+              <span>HVAC, plumbing, roofing, landscaping, and local trades.</span>
+            </a>
+            <a href="#sb-money-check" class="sb-dir-item">
+              <strong>Health, Legal &amp; Advisory</strong>
+              <span>Practices, firms, agencies, and B2B service owners.</span>
+            </a>
+            <a href="#sb-footer" class="sb-dir-item">
+              <strong>Level 9 OS &amp; AI Playbooks</strong>
+              <span>Operating guides, prompt libraries, and workflows.</span>
+            </a>
+          </div>
+
+          <div class="sb-dir-col">
+            <h4>Company</h4>
+            <a href="#sb-guide" class="sb-dir-item">
+              <strong>About Level 9 Virtual</strong>
+              <span>Our leadership, mission, and human-backed standards.</span>
+            </a>
+            <a href="#sb-standards" class="sb-dir-item">
+              <strong>Ownership Standards</strong>
+              <span>Why your accounts and customer records stay 100% yours.</span>
+            </a>
+            <a href="#sb-footer" class="sb-dir-item">
+              <strong>Contact &amp; Careers</strong>
+              <span>Talk with our team or apply to join Level 9 Virtual.</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6-COLUMN CLEAN FOOTER -->
+  <footer class="sb-footer" id="sb-footer">
+    <div class="sb-container">
+      <div class="sb-footer-grid">
+        <div class="sb-footer-brand">
+          <img src="assets/l9v-logo-light.png" alt="Level 9 Virtual">
+          <p>Level 9 Virtual<br>P.O. Box 143<br>Gallatin Gateway, MT 59730</p>
+          <a href="#sb-money-check" class="sb-btn sb-btn-gold sb-btn-header">Run the 60-Second Money Check</a>
+        </div>
+
+        <div class="sb-footer-col">
+          <h4>Owned AI</h4>
+          <a href="#sb-money-check">60-Second Money Check</a>
+          <a href="#sb-assistants">Owned AI Team Launch</a>
+          <a href="#sb-assistants">The 5 AI Assistants</a>
+          <a href="#sb-plan">How It Works</a>
+          <a href="#sb-standards">Ownership Standards</a>
+        </div>
+
+        <div class="sb-footer-col">
+          <h4>Solutions</h4>
+          <a href="#sb-guide">Dedicated AI Operators</a>
+          <a href="#sb-directory">Dedicated Team</a>
+          <a href="#sb-directory">Projects On Demand</a>
+          <a href="#sb-money-check">Pricing</a>
+        </div>
+
+        <div class="sb-footer-col">
+          <h4>Resources</h4>
+          <a href="#sb-assistants">See It in Action</a>
+          <a href="#sb-directory">Level 9 OS</a>
+          <a href="#sb-directory">Our Capabilities</a>
+          <a href="#sb-directory">AI Playbooks</a>
+          <a href="#sb-directory">Prompt Library</a>
+          <a href="#sb-money-check">ROI Calculator</a>
+          <a href="#sb-footer">Help &amp; FAQs</a>
+        </div>
+
+        <div class="sb-footer-col">
+          <h4>Company</h4>
+          <a href="#sb-guide">About Us</a>
+          <a href="#sb-guide">Leadership</a>
+          <a href="#sb-guide">Joe Rare, Founder</a>
+          <a href="#sb-footer">Partners</a>
+          <a href="#sb-footer">Careers</a>
+          <a href="#sb-footer">Become a VA</a>
+          <a href="#sb-footer">Contact</a>
+          <a href="#sb-footer">Sign in to OS</a>
+        </div>
+
+        <div class="sb-footer-col">
+          <h4>Legal</h4>
+          <a href="#sb-footer">Privacy Policy</a>
+          <a href="#sb-footer">Terms of Service</a>
+          <a href="#sb-footer">Data Ownership Terms</a>
+          <a href="#sb-footer">Cookie Notice</a>
+        </div>
+      </div>
+
+      <div class="sb-footer-bottom">
+        <span>&copy; 2026 Level 9 Virtual. All rights reserved.</span>
+        <span>Owned AI systems built inside your account and backed by real people.</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script id="site-switcher-and-b-script">
+(function(){
+  // Top-level Site A / Site B Switcher
+  const btnA = document.getElementById('btnSiteA');
+  const btnB = document.getElementById('btnSiteB');
+
+  function setSite(mode, updateHash){
+    const isB = mode === 'b';
+    document.documentElement.classList.toggle('mode-site-b', isB);
+    document.documentElement.classList.toggle('mode-site-a', !isB);
+    document.body.classList.toggle('mode-site-b', isB);
+    document.body.classList.toggle('mode-site-a', !isB);
+    btnA.classList.toggle('active', !isB);
+    btnB.classList.toggle('active', isB);
+    btnA.setAttribute('aria-selected', !isB ? 'true' : 'false');
+    btnB.setAttribute('aria-selected', isB ? 'true' : 'false');
+    window.scrollTo(0, 0);
+    if (updateHash) {
+      try { history.replaceState(null, '', isB ? '#site-b' : '#site-a'); } catch(e) {}
+    }
+  }
+
+  btnA.addEventListener('click', () => setSite('a', true));
+  btnB.addEventListener('click', () => setSite('b', true));
+
+  const h = (window.__initialSiteHash || '').toLowerCase();
+  if (h.startsWith('#site-a') || h.startsWith('#slide-')) {
+    setSite('a', false);
+  } else {
+    setSite('b', false);
+  }
+
+  // Site B Header Dropdowns & Mobile Drawer
+  const sbHeader = document.getElementById('sbHeader');
+  if (sbHeader) {
+    const items = Array.from(sbHeader.querySelectorAll('.sb-nav-item'));
+    function closeAll(except){
+      items.forEach(it => {
+        if (it !== except) {
+          it.classList.remove('open');
+          const b = it.querySelector('.sb-nav-link');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+    items.forEach(it => {
+      const btn = it.querySelector('.sb-nav-link');
+      btn.addEventListener('click', e => {
+        e.stopPropagation();
+        const isOpen = it.classList.contains('open');
+        closeAll();
+        if (!isOpen) {
+          it.classList.add('open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.sb-nav-item')) closeAll();
+    });
+    sbHeader.querySelectorAll('.sb-dd-link, .sb-mobile-drawer a').forEach(a => {
+      a.addEventListener('click', () => {
+        closeAll();
+        sbHeader.classList.remove('mobile-open');
+      });
+    });
+    const burger = document.getElementById('sbBurger');
+    if (burger) {
+      burger.addEventListener('click', () => {
+        const on = sbHeader.classList.toggle('mobile-open');
+        burger.setAttribute('aria-expanded', on ? 'true' : 'false');
+      });
+    }
+  }
+
+  // Site B Five Owned AI Assistants Switcher
+  const assistants = [
+    {
+      meta: 'Delivered on Day 1 · Built Inside Your Account',
+      title: 'Chief of Staff Assistant',
+      summary: 'Starts your morning with one clear summary of what actually needs your attention, so you stop digging through email threads and scattered messages.',
+      points: [
+        'Sorts incoming owner messages and surfaces urgent customer or team items first.',
+        'Prepares plain-English reply drafts written from your Company Rulebook.',
+        'Summarizes open commitments and calendar priorities before your day starts.'
+      ],
+      guardrail: 'Nothing is ever sent without your explicit approval.'
+    },
+    {
+      meta: 'Delivered on Day 15 · Built Inside Your Account',
+      title: 'Sales Assistant',
+      summary: 'Works your past customer list and open quotes every week so warm leads and previous buyers never slip through the cracks.',
+      points: [
+        'Drafts personalized check-ins for past customers who have been quiet for 90 days or more.',
+        'Tracks open estimates and prepares timely, helpful follow-up messages.',
+        'Flags warm replies immediately so you or your team can book the job fast.'
+      ],
+      guardrail: 'Every follow-up draft matches your tone and waits for your OK.'
+    },
+    {
+      meta: 'Delivered on Day 29 · Built Inside Your Account',
+      title: 'Marketing Assistant',
+      summary: 'Turns completed jobs into steady local reputation and repeat demand without needing an outside marketing retainer.',
+      points: [
+        'Prepares polite review requests right after happy customers finish a job.',
+        'Drafts seasonal tune-up, referral, and repeat-visit outreach for your customer list.',
+        'Keeps every message consistent with your offers, voice, and local positioning.'
+      ],
+      guardrail: 'All campaigns stay inside your account and require your sign-off.'
+    },
+    {
+      meta: 'Delivered on Day 43 · Built Inside Your Account',
+      title: 'Operations Assistant',
+      summary: 'Keeps recurring jobs, customer prep messages, and team handoffs organized so delivery does not depend on your memory.',
+      points: [
+        'Prepares pre-appointment reminders and post-job satisfaction check-ins.',
+        'Tracks recurring SOP steps and highlights stalled tasks before customers notice.',
+        'Organizes clean weekly notes so your team always knows what is next.'
+      ],
+      guardrail: 'Works alongside your team or your Level 9 Virtual Dedicated AI Operator.'
+    },
+    {
+      meta: 'Delivered on Day 57 · Built Inside Your Account',
+      title: 'Finance Assistant',
+      summary: 'Gives you clear weekly visibility into unpaid invoices and cash flow without digging through spreadsheets on Sunday night.',
+      points: [
+        'Prepares polite, professional payment reminders for overdue invoices.',
+        'Compiles a plain-English weekly snapshot of collected revenue and open balances.',
+        'Flags billing gaps early so earned money reaches your bank account faster.'
+      ],
+      guardrail: 'You approve every client reminder and retain full control of your books.'
+    }
+  ];
+
+  const assistBtns = Array.from(document.querySelectorAll('.sb-assist-btn'));
+  const assistPanel = document.getElementById('sbAssistPanel');
+  if (assistBtns.length && assistPanel) {
+    assistBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.dataset.sbAssist || 0);
+        const a = assistants[idx];
+        assistBtns.forEach(b => {
+          const on = b === btn;
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', on ? 'true' : 'false');
+        });
+        assistPanel.innerHTML =
+          '<div class="sb-assist-detail-meta">' + a.meta + '</div>' +
+          '<h3>' + a.title + '</h3>' +
+          '<p class="sb-assist-summary">' + a.summary + '</p>' +
+          '<ul class="sb-assist-points">' + a.points.map(p => '<li>' + p + '</li>').join('') + '</ul>' +
+          '<p class="sb-assist-guardrail"><strong>Your control:</strong> ' + a.guardrail + '</p>';
+      });
+    });
+  }
+
+  // Site B Live 60-Second Money Check Calculator
+  const avgSaleEl = document.getElementById('sbAvgSale');
+  const countEl = document.getElementById('sbQuietCount');
+  const sliderEl = document.getElementById('sbOwnSlider');
+  const quotesWrap = document.getElementById('sbOpenQuotesWrap');
+  const quotesAmtEl = document.getElementById('sbOpenQuotesAmt');
+  const quotesRow = document.getElementById('sbResQuotesRow');
+  let includeQuotes = false;
+
+  function fmtMoney(n){
+    return '$' + Math.round(n).toLocaleString('en-US');
+  }
+
+  function updateCalc(){
+    const sale = Math.max(0, Number(avgSaleEl.value) || 0);
+    const count = Math.max(0, Number(countEl.value) || 0);
+    const pct = Math.max(1, Math.min(100, Number(sliderEl.value) || 10));
+    const pool = sale * count;
+    const ownCustomers = Math.max(1, Math.round(count * pct / 100));
+    const ownTotal = ownCustomers * sale;
+
+    document.getElementById('sbResPool').textContent = fmtMoney(pool);
+    document.getElementById('sbResFormula').textContent =
+      count.toLocaleString('en-US') + ' past customers quiet for 90+ days x ' + fmtMoney(sale) + ' average sale = ' + fmtMoney(pool) + ' in repeat sales sitting inside your own customer list.';
+    document.getElementById('sbRes5').textContent = fmtMoney(5 * sale);
+    document.getElementById('sbRes10').textContent = fmtMoney(10 * sale);
+    document.getElementById('sbRes20').textContent = fmtMoney(20 * sale) + ' per year';
+    document.getElementById('sbSliderPctLabel').textContent = pct + '%';
+    document.getElementById('sbOwnCalcLabel').textContent = ownCustomers.toLocaleString('en-US') + ' past customers x ' + fmtMoney(sale);
+    document.getElementById('sbOwnCalcVal').textContent = fmtMoney(ownTotal);
+
+    if (includeQuotes) {
+      const qAmt = Math.max(0, Number(quotesAmtEl.value) || 0);
+      quotesRow.style.display = 'flex';
+      document.getElementById('sbResQuotesVal').textContent = fmtMoney(qAmt);
+    } else {
+      quotesRow.style.display = 'none';
+    }
+  }
+
+  if (avgSaleEl && countEl && sliderEl) {
+    avgSaleEl.addEventListener('input', updateCalc);
+    countEl.addEventListener('input', () => {
+      document.querySelectorAll('#sbCountPills .sb-choice-pill').forEach(p => {
+        p.classList.toggle('active', Number(p.dataset.sbCount) === Number(countEl.value));
+      });
+      updateCalc();
+    });
+    sliderEl.addEventListener('input', updateCalc);
+    quotesAmtEl.addEventListener('input', updateCalc);
+
+    document.querySelectorAll('#sbCountPills .sb-choice-pill').forEach(p => {
+      p.addEventListener('click', () => {
+        countEl.value = p.dataset.sbCount;
+        document.querySelectorAll('#sbCountPills .sb-choice-pill').forEach(x => x.classList.toggle('active', x === p));
+        updateCalc();
+      });
+    });
+
+    document.querySelectorAll('#sbQuotesToggle .sb-choice-pill').forEach(p => {
+      p.addEventListener('click', () => {
+        includeQuotes = p.dataset.sbQuotes === 'yes';
+        document.querySelectorAll('#sbQuotesToggle .sb-choice-pill').forEach(x => x.classList.toggle('active', x === p));
+        quotesWrap.style.display = includeQuotes ? 'block' : 'none';
+        updateCalc();
+      });
+    });
+
+    updateCalc();
+  }
+})();
+</script>
+
 </body>
 </html>
