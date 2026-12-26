@@ -2207,10 +2207,26 @@ body.mode-site-b #site-b-wrapper {
     #site-b-wrapper .v5-os-team-list li { position: relative; padding-left: 14px; font-size: 15px; line-height: 1.4; color: #D2DAE6; white-space: nowrap; }
     #site-b-wrapper .v5-os-team-list li::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: #FDC213; }
     #site-b-wrapper .v2-hero-actions .sb-text-link { align-self: flex-start; width: fit-content; max-width: 100%; }
-    @media (min-width: 1025px) {
-      #site-b-wrapper .v2-hero-grid { grid-template-columns: 1.14fr 0.86fr; gap: 48px; }
-      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr; gap: 10px; }
-      #site-b-wrapper .v5-os-card { min-height: 0; padding: 13px 16px; }
+    @media (min-width: 1200px) {
+      #site-b-wrapper .v2-hero-grid { grid-template-columns: minmax(570px, 1.1fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+      #site-b-wrapper .v5-os { padding: 18px; }
+      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+      #site-b-wrapper .v5-os-card { flex-direction: column; align-items: flex-start; gap: 12px; min-height: 0; padding: 16px 13px 15px; }
+      #site-b-wrapper .v5-os-card-wide { flex-direction: row; align-items: center; gap: 14px; }
+      #site-b-wrapper .v5-os-team-list { display: flex; flex-wrap: wrap; gap: 4px 0; }
+      #site-b-wrapper .v5-os-team-list li { padding-left: 0; }
+      #site-b-wrapper .v5-os-team-list li::before { display: none; }
+      #site-b-wrapper .v5-os-team-list li + li::before { content: "\00B7"; display: inline; position: static; background: none; color: #FDC213; width: auto; height: auto; padding: 0 6px; font-weight: 700; }
+      #site-b-wrapper .v5-os-team { padding: 18px 18px; }
+      #site-b-wrapper .v5-os-team-list li { font-size: 14px; }
+    }
+    @media (min-width: 1025px) and (max-width: 1199px) {
+      #site-b-wrapper .v2-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      #site-b-wrapper .v5-os { max-width: 720px; }
+      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
+    }
+    @media (min-width: 641px) and (max-width: 1024px) {
+      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
     }
     #site-b-wrapper .v5-os-team span span, #site-b-wrapper .v5-os-team .v5-nb { display: inline; white-space: nowrap; }
     @media (max-width: 1024px) {
