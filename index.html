@@ -2181,6 +2181,52 @@ body.mode-site-b #site-b-wrapper {
 #site-b-wrapper .v2-human .v2-talent-list b { color: #FDC213; }
 #site-b-wrapper .sb-footer .sb-btn-gold, #site-b-wrapper .sb-footer a.sb-btn-gold { background: #FDC213; color: #0F2744; }
 #site-b-wrapper .sb-footer .sb-btn-gold:hover { background: #E5AE0E; }
+
+    /* ===== SITE B V5: two-line hero + operating system visual ===== */
+    #site-b-wrapper .v2-hero { padding-top: 64px; }
+    #site-b-wrapper .v2-hero-grid { grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; padding-bottom: 56px; }
+    #site-b-wrapper .v2-hero .sb-h1 { font-size: clamp(40px, 4.3vw, 60px); line-height: 1.02; letter-spacing: -0.035em; color: #0F2744; margin: 0 0 14px; }
+    #site-b-wrapper .v5-hero-sub { margin: 0 0 24px; font-size: clamp(24px, 2.3vw, 32px); line-height: 1.2; font-weight: 600; letter-spacing: -0.02em; color: #10406D; }
+    #site-b-wrapper .v2-hero .sb-lead { font-size: 17.5px; line-height: 1.6; color: #334155; }
+    #site-b-wrapper .v2-hero-actions { margin-top: 30px; }
+    #site-b-wrapper .v5-os { background: #F5F7FA; border: 1px solid #D6DEE8; border-radius: 14px; padding: 26px 26px 26px; box-shadow: 0 30px 70px rgba(15,39,68,0.12); }
+    #site-b-wrapper .v5-os-head { display: flex; align-items: center; gap: 14px; margin-bottom: 18px; }
+    #site-b-wrapper .v5-os-label { font-size: 14px; font-weight: 700; letter-spacing: 0.12em; color: #10406D; white-space: nowrap; }
+    #site-b-wrapper .v5-os-rule { flex: 1; height: 3px; background: #FDC213; border-radius: 2px; }
+    #site-b-wrapper .v5-os-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    #site-b-wrapper .v5-os-card { display: flex; align-items: center; gap: 14px; background: #FFFFFF; border: 1px solid #E2E8F0; border-radius: 10px; padding: 16px 16px; min-height: 84px; }
+    #site-b-wrapper .v5-os-card-wide { grid-column: 1 / -1; }
+    #site-b-wrapper .v5-os-ico { flex: 0 0 44px; width: 44px; height: 44px; border-radius: 10px; background: #0F2744; color: #FDC213; display: inline-flex; align-items: center; justify-content: center; }
+    #site-b-wrapper .v5-os-card strong { display: block; font-size: 16.5px; font-weight: 700; color: #0F2744; line-height: 1.25; letter-spacing: -0.01em; }
+    #site-b-wrapper .v5-os-card span:not(.v5-os-ico) { display: block; margin-top: 3px; font-size: 15px; line-height: 1.35; color: #334155; }
+    #site-b-wrapper .v5-os-team { margin-top: 14px; background: #0F2744; border-radius: 10px; padding: 20px 22px; border-left: 5px solid #FDC213; }
+    #site-b-wrapper .v5-os-team strong { display: block; font-size: 19px; font-weight: 700; color: #FFFFFF; letter-spacing: -0.01em; }
+    #site-b-wrapper .v5-os-team span { display: block; margin-top: 6px; font-size: 15px; line-height: 1.45; color: #D2DAE6; }
+    #site-b-wrapper .v5-os-team i { font-style: normal; color: #FDC213; padding: 0 3px; }
+    #site-b-wrapper .v5-os-team-list { list-style: none; margin: 10px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 5px; }
+    #site-b-wrapper .v5-os-team-list li { position: relative; padding-left: 14px; font-size: 15px; line-height: 1.4; color: #D2DAE6; white-space: nowrap; }
+    #site-b-wrapper .v5-os-team-list li::before { content: ""; position: absolute; left: 0; top: 7px; width: 7px; height: 7px; border-radius: 50%; background: #FDC213; }
+    #site-b-wrapper .v2-hero-actions .sb-text-link { align-self: flex-start; width: fit-content; max-width: 100%; }
+    @media (min-width: 1025px) {
+      #site-b-wrapper .v2-hero-grid { grid-template-columns: 1.14fr 0.86fr; gap: 48px; }
+      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr; gap: 10px; }
+      #site-b-wrapper .v5-os-card { min-height: 0; padding: 13px 16px; }
+    }
+    #site-b-wrapper .v5-os-team span span, #site-b-wrapper .v5-os-team .v5-nb { display: inline; white-space: nowrap; }
+    @media (max-width: 1024px) {
+      #site-b-wrapper .v2-hero-grid { grid-template-columns: 1fr; gap: 40px; }
+    }
+    @media (max-width: 640px) {
+      #site-b-wrapper .v2-hero { padding-top: 40px; }
+      #site-b-wrapper .v2-hero .sb-h1 { font-size: 40px; }
+      #site-b-wrapper .v5-hero-sub { font-size: 23px; }
+      #site-b-wrapper .v5-os { padding: 18px 14px 14px; border-radius: 12px; }
+      #site-b-wrapper .v5-os-grid { grid-template-columns: 1fr; gap: 10px; }
+      #site-b-wrapper .v5-os-card { min-height: 0; padding: 13px 14px; }
+      #site-b-wrapper .v5-os-label { font-size: 13px; letter-spacing: 0.08em; }
+      #site-b-wrapper .v5-os-team { padding: 16px 16px; }
+      #site-b-wrapper .v5-os-team strong { font-size: 17.5px; }
+    }
 </style>
 </head>
 <body class="mode-site-b">
@@ -3576,9 +3622,9 @@ body.mode-site-b #site-b-wrapper {
       <div class="sb-container">
         <div class="v2-hero-grid">
           <div class="v2-hero-copy">
-            <p class="sb-eyebrow">LEVEL 9 VIRTUAL &middot; CUSTOM AI ASSISTANTS + DEDICATED HUMAN TALENT</p>
-            <h1 class="sb-h1">Accelerate Your Revenue and Operations With Custom AI Assistants and Dedicated Human Talent.</h1>
-            <p class="sb-lead">We build and integrate custom AI assistants inside your own account, backed by trained AI Operators and dedicated human teams for your admin, marketing, sales, and operations.</p>
+            <h1 class="sb-h1">Grow Revenue. Maximize Profit.</h1>
+            <p class="v5-hero-sub">With AI Assistants and Human Teams.</p>
+            <p class="sb-lead">We build custom AI assistants inside your own account, backed by trained AI Operators and dedicated teams for your admin, marketing, sales, and operations.</p>
             <div class="v2-hero-actions">
               <div class="dr-cta-stack">
                 <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
@@ -3587,10 +3633,17 @@ body.mode-site-b #site-b-wrapper {
               <a href="#sb-ai" class="sb-text-link">See how AI assistants and human talent work together &rarr;</a>
             </div>
           </div>
-          <figure class="v2-hero-figure">
-            <img src="assets/dr-smb-hero.jpg" alt="Confident local small business owner standing in the bright front office of his home-services company, with a workshop and service van softly blurred behind him">
-            <figcaption><span>Custom AI assistants for speed and consistency.</span><span>Dedicated human talent for judgment and daily execution.</span></figcaption>
-          </figure>
+          <div class="v5-os">
+  <div class="v5-os-head"><span class="v5-os-label">YOUR INTEGRATED OPERATING SYSTEM</span><span class="v5-os-rule" aria-hidden="true"></span></div>
+  <div class="v5-os-grid">
+    <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span><div><strong>Chief of Staff</strong><span>Daily priorities &amp; inbox</span></div></div>
+    <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span><div><strong>Sales Assistant</strong><span>Open quotes &amp; follow-up</span></div></div>
+    <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10v4h3l7 4V6l-7 4H3z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></span><div><strong>Marketing Assistant</strong><span>Campaigns &amp; past customers</span></div></div>
+    <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2 2 4-4"/></svg></span><div><strong>Operations Assistant</strong><span>Schedules &amp; daily tasks</span></div></div>
+    <div class="v5-os-card v5-os-card-wide"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><div><strong>Finance Assistant</strong><span>Invoices &amp; cash tracking</span></div></div>
+  </div>
+  <div class="v5-os-team"><strong>Backed by Your Dedicated Human Team</strong><ul class="v5-os-team-list"><li>Dedicated AI Operators</li><li>Dedicated Teams</li><li>Projects On Demand</li></ul></div>
+</div>
         </div>
         <div class="v2-trust">
           <div><strong>Admin</strong><span>Inbox, scheduling, and daily owner briefs handled every morning.</span></div>
