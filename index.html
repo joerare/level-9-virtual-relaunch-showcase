@@ -2274,6 +2274,18 @@ body.mode-site-b #site-b-wrapper {
       #site-b-wrapper .v5-os .v5-os-team-list { flex-direction: column; align-items: center; gap: 3px; }
       #site-b-wrapper .v5-os .v5-os-team-list li + li::before { display: none; }
     }
+
+    /* ===== SITE B V9: Money Check explanation + personalized label ===== */
+    #site-b-wrapper .v9-mc-explain { margin: 0 0 16px; max-width: 520px; font-size: 16px; line-height: 1.55; color: #334155; }
+    #site-b-wrapper .v2-hero .dr-cta-stack { margin-top: 26px; }
+    #site-b-wrapper .v2-final .v9-mc-explain { margin: 18px auto 0; max-width: 640px; }
+    #site-b-wrapper .v9-mc-btn { white-space: normal; text-align: center; line-height: 1.3; }
+    #site-b-wrapper .sb-footer .v9-footer-explain { margin: 18px 0 14px; max-width: 320px; font-size: 15px; line-height: 1.55; color: #D2DAE6; }
+    #site-b-wrapper .sb-footer .v9-mc-btn { max-width: 100%; }
+    @media (max-width: 640px) {
+      #site-b-wrapper .v9-mc-btn { width: 100%; padding-left: 16px; padding-right: 16px; }
+      #site-b-wrapper .sb-footer .v9-footer-explain { max-width: none; }
+    }
 </style>
 </head>
 <body class="mode-site-b">
@@ -3674,8 +3686,8 @@ body.mode-site-b #site-b-wrapper {
             <p class="sb-lead">We build custom AI assistants inside your own account, backed by trained AI Operators and dedicated teams for your admin, marketing, sales, and operations.</p>
             <div class="v2-hero-actions">
               <div class="dr-cta-stack">
-                <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
-                <p class="dr-autonomy">Uses only your own numbers. No sales call required.</p>
+                <p class="dr-autonomy v9-mc-explain">Pick your industry and enter a few quick numbers to see how much revenue, profit, and owner time your business is leaving on the table each year, with a custom breakdown in 60 seconds. No sales call required.</p>
+                <a href="#sb-money-check" class="sb-btn sb-btn-gold v9-mc-btn">Run Your Personalized 60-Second Money Check</a>
               </div>
               <a href="#sb-ai" class="sb-text-link">See how AI assistants and human talent work together &rarr;</a>
             </div>
@@ -4119,8 +4131,8 @@ body.mode-site-b #site-b-wrapper {
       <div class="sb-container">
         <p class="sb-eyebrow">Start With Your Own Numbers</p>
         <h2 class="sb-h2">Would it be a bad idea to see what is already sitting inside your customer list before you add more capacity?</h2>
-        <p>Run the 60-Second Money Check with your real average sale and customer count, then see how custom AI assistants and dedicated human talent can accelerate your revenue and operations. No sales call required.</p>
-        <a href="#sb-money-check" class="sb-btn sb-btn-gold">Run the 60-Second Money Check</a>
+        <p class="v9-mc-explain">Pick your industry and enter a few quick numbers to see how much revenue, profit, and owner time your business is leaving on the table each year, with a custom breakdown in 60 seconds. No sales call required. Then see how custom AI assistants and dedicated human talent can accelerate your revenue and operations.</p>
+        <a href="#sb-money-check" class="sb-btn sb-btn-gold v9-mc-btn">Run Your Personalized 60-Second Money Check</a>
       </div>
     </section>
 
@@ -4203,7 +4215,8 @@ body.mode-site-b #site-b-wrapper {
         <div class="sb-footer-brand">
           <img src="assets/l9v-logo-light.png" alt="Level 9 Virtual">
           <p>Level 9 Virtual<br>P.O. Box 143<br>Gallatin Gateway, MT 59730</p>
-          <a href="#sb-money-check" class="sb-btn sb-btn-gold sb-btn-header">Run the 60-Second Money Check</a>
+          <p class="v9-footer-explain">Pick your industry and enter a few quick numbers to see how much revenue, profit, and owner time your business is leaving on the table each year, with a custom breakdown in 60 seconds. No sales call required.</p>
+          <a href="#sb-money-check" class="sb-btn sb-btn-gold sb-btn-header v9-mc-btn">Run Your Personalized 60-Second Money Check</a>
         </div>
 
         <div class="sb-footer-col">
