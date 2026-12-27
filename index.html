@@ -2263,6 +2263,17 @@ body.mode-site-b #site-b-wrapper {
       #site-b-wrapper .v7-cos .v7-cos-top strong { font-size: 17.5px; }
       #site-b-wrapper .v7-cos .v7-cos-body span.v7-cos-sub { font-size: 14px; }
     }
+
+    /* ===== SITE B V8: centered human team bar ===== */
+    #site-b-wrapper .v5-os .v5-os-team { text-align: center; }
+    #site-b-wrapper .v5-os .v5-os-team-list { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0; }
+    #site-b-wrapper .v5-os .v5-os-team-list li { padding-left: 0; }
+    #site-b-wrapper .v5-os .v5-os-team-list li::before { display: none; }
+    #site-b-wrapper .v5-os .v5-os-team-list li + li::before { content: "\00B7"; display: inline; position: static; background: none; color: #FDC213; width: auto; height: auto; padding: 0 7px; font-weight: 700; }
+    @media (max-width: 640px) {
+      #site-b-wrapper .v5-os .v5-os-team-list { flex-direction: column; align-items: center; gap: 3px; }
+      #site-b-wrapper .v5-os .v5-os-team-list li + li::before { display: none; }
+    }
 </style>
 </head>
 <body class="mode-site-b">
@@ -3679,7 +3690,7 @@ body.mode-site-b #site-b-wrapper {
     <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 15l2 2 4-4"/></svg></span><div><strong>Operations Assistant</strong><span>Schedules &amp; daily tasks</span></div></div>
     <div class="v5-os-card"><span class="v5-os-ico" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span><div><strong>Finance Assistant</strong><span>Invoices &amp; cash tracking</span></div></div>
   </div>
-  <div class="v5-os-team"><strong>Backed by Your Dedicated Human Team</strong><ul class="v5-os-team-list"><li>Dedicated AI Operators</li><li>Dedicated Teams</li><li>Projects On Demand</li></ul></div>
+  <div class="v5-os-team"><strong>Backed by Your Dedicated Human Team</strong><ul class="v5-os-team-list"><li>Dedicated AI Operators</li><li>Dedicated Teams</li></ul></div>
 </div>
         </div>
         <div class="v2-trust">
