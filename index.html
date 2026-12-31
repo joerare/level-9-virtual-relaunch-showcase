@@ -2393,13 +2393,6 @@ body.mode-site-b #site-b-wrapper {
 .nv-review{font-size:15px;font-weight:600;color:var(--blue);border-bottom:1.5px solid rgba(16,64,109,.3)}
 .nv-app-input{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 18px 18px;padding:8px 8px 8px 16px;border:1px solid #DCE3EC;border-radius:12px;background:#fff;color:#7A8798;font-size:15px}
 .nv-send{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:9px;background:var(--navy);color:#fff}
-.nv-float{position:absolute;right:-18px;bottom:0;width:290px;background:#fff;border:1px solid #DCE3EC;border-radius:16px;padding:16px 18px 14px;box-shadow:0 24px 48px -22px rgba(15,39,68,.4)}
-.nv-float-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
-.nv-float-head span{font-size:15px;font-weight:700;color:var(--navy)}
-.nv-float-head em{font-style:normal;font-size:13px;font-weight:600;color:#52627A;border:1px solid #D5DDE7;border-radius:999px;padding:1px 9px}
-.nv-float ol{display:flex;flex-direction:column;gap:8px}
-.nv-float li{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--body);font-weight:500}
-.nv-float li span{display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:7px;background:#EEF3F9;color:var(--blue);font-size:13px;font-weight:700;flex:none}
 
 /* Proof strip */
 .nv-proof{background:var(--navy);color:#fff}
@@ -2530,7 +2523,6 @@ body.mode-site-b #site-b-wrapper {
 
 /* Responsive */
 @media (max-width:1180px){
-  .nv-float{right:8px}
   .nv-h1{font-size:60px}
 }
 @media (max-width:1024px){
@@ -2567,7 +2559,6 @@ body.mode-site-b #site-b-wrapper {
   .nv-chat{padding:18px 14px 14px;min-height:0}
   .nv-msg-user{max-width:92%}
   .nv-msg-ai{max-width:100%}
-  .nv-float{position:relative;right:auto;bottom:auto;width:100%;margin-top:16px}
   .nv-proof-row{flex-direction:column;gap:10px;padding-top:20px;padding-bottom:20px}
   .nv-proof-item{padding:0}
   .nv-proof-item + .nv-proof-item{border-left:0}
@@ -2589,16 +2580,170 @@ body.mode-site-b #site-b-wrapper {
 #site-b-wrapper .nv-msg-user p{padding:13px 17px}
 #site-b-wrapper .nv-bubble p{margin:0}
 #site-b-wrapper #sbOwnCalcVal{color:var(--gold)}
-#site-b-wrapper .nv-hero-visual{padding-bottom:64px;padding-right:28px}
-#site-b-wrapper .nv-float{right:-6px;bottom:0}
 #site-b-wrapper #sbOwnCalcVal{color:var(--gold) !important}
 #site-b-wrapper .nv-prefer{margin-top:40px}
-#site-b-wrapper .nv-hero-visual{padding-bottom:118px}
-#site-b-wrapper .nv-float{bottom:0; right:-10px}
-#site-b-wrapper .nv-hero-visual{padding-bottom:150px}
-#site-b-wrapper .nv-float{bottom:0; right:-10px}
 
 .nv-review{white-space:nowrap}
+
+/* Spacing fixes: restore margins and padding overridden by #site-b-wrapper resets */
+#site-b-wrapper .nv-h1{margin:0 0 20px}
+#site-b-wrapper .nv-h2{margin:0 0 20px}
+#site-b-wrapper .nv-hero-lead,
+#site-b-wrapper .nv-lead,
+#site-b-wrapper .nv-center .nv-lead{margin-top:0}
+#site-b-wrapper .nv-card h3{margin:12px 0 10px}
+#site-b-wrapper .nv-role h3,
+#site-b-wrapper .nv-q h3{margin:0 0 10px}
+#site-b-wrapper .nv-card p,
+#site-b-wrapper .nv-role p,
+#site-b-wrapper .nv-q p,
+#site-b-wrapper .nv-dialog p{margin-top:0}
+#site-b-wrapper h3:not(.nv-step h3) + p{margin-top:0}
+
+/* Hero */
+@media (min-width:1025px){
+  #site-b-wrapper .nv-hero-grid{grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:48px;align-items:center}
+  #site-b-wrapper .nv-h1 .nv-h1-sub{font-size:30px;white-space:nowrap}
+}
+#site-b-wrapper .nv-hero{padding:80px 0 80px}
+#site-b-wrapper .nv-hero-visual{padding:0;margin:0;align-self:center}
+#site-b-wrapper .nv-hero-lead{max-width:560px}
+#site-b-wrapper .nv-app-name{gap:4px}
+#site-b-wrapper .nv-chat{min-height:0;padding:20px 20px 20px;gap:16px}
+#site-b-wrapper .nv-msg-user{gap:6px}
+#site-b-wrapper .nv-msg-ai{max-width:100%}
+#site-b-wrapper .nv-bubble{min-width:0;padding:16px 16px 16px}
+#site-b-wrapper .nv-bubble p{margin:0;text-wrap:pretty}
+#site-b-wrapper .nv-drafts{margin-top:14px;gap:8px}
+#site-b-wrapper .nv-draft{align-items:flex-start;padding:10px 12px;gap:10px}
+#site-b-wrapper .nv-draft-ico{flex:none;padding-top:2px}
+#site-b-wrapper .nv-draft-lines{min-width:0;gap:3px}
+#site-b-wrapper .nv-draft-title{display:block;font-size:13px;line-height:1.4;font-weight:650;color:var(--blue)}
+#site-b-wrapper .nv-draft-copy{display:block;font-size:14px;line-height:1.45;color:var(--body);text-wrap:pretty}
+#site-b-wrapper .nv-draft-tag{flex:none;font-size:13px;line-height:1.4}
+#site-b-wrapper .nv-bubble-actions{margin-top:16px}
+#site-b-wrapper .nv-app-input{margin-top:2px}
+
+/* Daily top 3 */
+#site-b-wrapper #sb-daily .nv-ph-row{margin-top:28px}
+#site-b-wrapper .nv-top3-head{padding:22px 26px}
+#site-b-wrapper .nv-top3-kicker{margin-bottom:4px}
+#site-b-wrapper .nv-top3-list strong{text-wrap:balance}
+#site-b-wrapper .nv-top3-list div span{margin-top:8px}
+#site-b-wrapper #sb-daily p.nv-top3-note{padding:18px 26px;margin:0;line-height:1.5;text-wrap:pretty}
+
+/* How it works */
+#site-b-wrapper #sb-how .nv-center{max-width:none}
+#site-b-wrapper .nv-mini-work .nv-mini-ok{padding:12px;text-wrap:balance}
+#site-b-wrapper .nv-step-ui{padding:18px 14px}
+#site-b-wrapper .nv-mini-work .nv-mini-ok > span:last-child{text-wrap:balance}
+
+/* Money check */
+#site-b-wrapper #sb-money-check p.nv-res-note{margin:16px 0 0}
+#site-b-wrapper #sb-money-check p.nv-res-formula{margin-top:14px;text-wrap:pretty}
+#site-b-wrapper .nv-res-big{margin-top:10px}
+#site-b-wrapper .nv-res-cta{margin-top:4px}
+
+/* Human teams */
+#site-b-wrapper .nv-human-grid{grid-template-columns:minmax(0,.84fr) minmax(0,1.16fr);gap:56px}
+#site-b-wrapper .nv-roles{gap:14px}
+#site-b-wrapper .nv-role{padding:22px 18px 22px;display:flex;flex-direction:column;align-items:flex-start}
+#site-b-wrapper .nv-role h3{font-size:18px;line-height:1.3;white-space:nowrap}
+#site-b-wrapper .nv-role p,
+#site-b-wrapper .nv-q p{text-wrap:pretty}
+
+/* Ways to start */
+#site-b-wrapper .nv-card-featured{overflow:hidden;isolation:isolate;border-top:6px solid var(--gold);padding-top:30px}
+#site-b-wrapper .nv-card-featured::before{content:none;display:none}
+#site-b-wrapper .nv-cards .nv-card > .nv-btn{margin-top:auto}
+#site-b-wrapper .nv-card .nv-ph-row{margin-top:20px;margin-bottom:28px;align-content:flex-start}
+#site-b-wrapper #sb-paths p.nv-prefer{line-height:1.8}
+#site-b-wrapper #sb-paths p.nv-prefer .nv-link{margin:6px 0 0 8px;vertical-align:middle}
+
+/* Footer */
+#site-b-wrapper .nv-footer-brand img{height:48px;width:auto}
+#site-b-wrapper .nv-footer-brand p{margin-top:24px}
+#site-b-wrapper .nv-footer-col h4{margin:0 0 8px}
+
+/* Dialog */
+#site-b-wrapper #v2Dialog{padding:34px 34px 30px}
+#site-b-wrapper #v2Dialog h3{margin:14px 0 10px}
+#site-b-wrapper #v2Dialog p{margin:0 0 24px;text-wrap:pretty}
+#site-b-wrapper #v2Dialog [data-nv-close].nv-btn{margin-top:0}
+
+@media (max-width:1180px) and (min-width:1025px){
+  #site-b-wrapper .nv-hero-grid{gap:36px}
+  #site-b-wrapper .nv-h1 .nv-h1-sub{font-size:25px}
+  #site-b-wrapper .nv-role h3{font-size:16px;white-space:normal}
+}
+@media (max-width:1024px){
+  #site-b-wrapper .nv-human-grid{grid-template-columns:1fr;gap:48px}
+  #site-b-wrapper .nv-role h3{white-space:normal}
+}
+@media (max-width:640px){
+  #site-b-wrapper .nv-hero{padding:44px 0 52px}
+  #site-b-wrapper .nv-h1,#site-b-wrapper .nv-h2{margin-bottom:16px}
+  #site-b-wrapper .nv-chat{padding:16px 12px 16px}
+  #site-b-wrapper .nv-msg-ai{gap:8px}
+  #site-b-wrapper .nv-bubble{padding:14px 12px 14px}
+  #site-b-wrapper .nv-draft{padding:10px;gap:8px;flex-wrap:wrap}
+  #site-b-wrapper .nv-draft{display:grid;grid-template-columns:auto minmax(0,1fr);row-gap:3px}
+  #site-b-wrapper .nv-draft-tag{display:none}
+  #site-b-wrapper .nv-hero-actions{margin-top:28px}
+  #site-b-wrapper .nv-proof-row{flex-direction:row;flex-wrap:wrap;gap:12px 0;padding-top:18px;padding-bottom:18px}
+  #site-b-wrapper .nv-proof-item{padding:0;flex-wrap:wrap;justify-content:center;gap:8px}
+  #site-b-wrapper .nv-proof-item{width:50%}
+  #site-b-wrapper .nv-proof-item + .nv-proof-item{border-left:1px solid rgba(255,255,255,.18)}
+  #site-b-wrapper #sb-daily .nv-top3-head{padding:20px 18px}
+  #site-b-wrapper #sb-daily p.nv-top3-note{padding:18px}
+  #site-b-wrapper .nv-top3-list li{gap:10px 12px}
+  #site-b-wrapper .nv-role{padding:22px 20px}
+  #site-b-wrapper .nv-role h3{font-size:19px}
+  #site-b-wrapper .nv-roles{gap:14px;margin-top:28px}
+  #site-b-wrapper #sb-paths p.nv-prefer{display:flex;flex-direction:column;align-items:center;gap:8px}
+  #site-b-wrapper #sb-paths p.nv-prefer .nv-link{margin:0;line-height:1.4}
+  #site-b-wrapper .nv-card .nv-ph-spacer{display:none}
+  #site-b-wrapper .nv-card .nv-ph-row{margin-bottom:24px}
+  #site-b-wrapper .nv-card:not(:has(.nv-ph)) .nv-btn{margin-top:24px}
+  #site-b-wrapper .nv-card h3{font-size:24px}
+  #site-b-wrapper .nv-pills{gap:8px}
+  #site-b-wrapper #sbCountPills{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+  #site-b-wrapper #sbCountPills .sb-choice-pill{padding:8px 2px;font-size:14px}
+  #site-b-wrapper .nv-footer-brand img{height:48px}
+  #site-b-wrapper .nv-footer-bottom{gap:12px 16px}
+}
+
+/* Additional spacing and wrapping cleanup */
+#site-b-wrapper .nv-card p{text-wrap:pretty}
+#site-b-wrapper #v2Dialog h3{line-height:1.2}
+#site-b-wrapper .nv-res-formula{text-wrap:balance}
+@media (min-width:1025px){
+ #site-b-wrapper #sbPathsTitle{}
+ #site-b-wrapper .nv-card:first-child h3{text-wrap:balance}
+}
+
+@media (max-width:640px){
+ #site-b-wrapper .nv-proof-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;flex-wrap:nowrap}
+ #site-b-wrapper .nv-proof-item span{font-size:15px;text-align:center}
+ #site-b-wrapper .nv-proof-row{padding-top:20px;padding-bottom:20px}
+ #site-b-wrapper #sb-money-check .nv-res-row > span{flex:1 1 0;text-wrap:balance;line-height:1.45}
+ #site-b-wrapper #sb-money-check .nv-res-row{gap:12px}
+ #site-b-wrapper #sbOwnCalcLabel{white-space:nowrap;flex:0 0 auto}
+ #site-b-wrapper .nv-slider-top label{text-wrap:balance}
+}
+
+@media (max-width:640px){
+ #site-b-wrapper #sb-money-check .nv-own-row{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-top:14px}
+ #site-b-wrapper #sb-money-check .nv-own-row > span#sbOwnCalcLabel{flex:1 1 auto;white-space:nowrap;font-size:15px}
+ #site-b-wrapper #sb-money-check .nv-own-row > strong{flex:none}
+}
+
+@media (max-width:640px){
+ #site-b-wrapper #sb-money-check .nv-slider-box{padding:18px 16px}
+ #site-b-wrapper #sb-money-check .nv-own-row{gap:14px}
+ #site-b-wrapper #sb-money-check .nv-own-row > span#sbOwnCalcLabel{font-size:14px}
+ #site-b-wrapper #sb-money-check .nv-own-row > strong{font-size:20px}
+}
 </style>
 </head>
 <body class="mode-site-b">
@@ -3955,10 +4100,10 @@ body.mode-site-b #site-b-wrapper {
                     <span class="nv-badge"><svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M8 1.5l5.5 2v4c0 3.4-2.3 6-5.5 7-3.2-1-5.5-3.6-5.5-7v-4L8 1.5z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M5.6 8.1l1.7 1.7 3.2-3.4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Reviewed by Level&nbsp;9</span>
                   </div>
                   <p>Your follow-up messages are ready for your&nbsp;approval.</p>
-                  <div class="nv-drafts" aria-hidden="true">
-                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><b></b><b></b></span><span class="nv-draft-tag">Draft</span></div>
-                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><b></b><b></b></span><span class="nv-draft-tag">Draft</span></div>
-                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><b></b><b></b></span><span class="nv-draft-tag">Draft</span></div>
+                  <div class="nv-drafts">
+                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><span class="nv-draft-title">First follow-up</span><span class="nv-draft-copy">Hi there! We've missed you and would love to see you&nbsp;again.</span></span><span class="nv-draft-tag">Draft</span></div>
+                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><span class="nv-draft-title">Second follow-up</span><span class="nv-draft-copy">Just checking in. Is there anything we can help you&nbsp;with?</span></span><span class="nv-draft-tag">Draft</span></div>
+                    <div class="nv-draft"><span class="nv-draft-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><rect x="1.8" y="3.2" width="12.4" height="9.6" rx="1.6" stroke="currentColor" stroke-width="1.4"/><path d="M2.4 4.2L8 8.6l5.6-4.4" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span><span class="nv-draft-lines"><span class="nv-draft-title">Final follow-up</span><span class="nv-draft-copy">Ready when you are. Just reply here and we'll&nbsp;help.</span></span><span class="nv-draft-tag">Draft</span></div>
                   </div>
                   <div class="nv-bubble-actions">
                     <span class="nv-approve">Approve</span>
@@ -3973,14 +4118,7 @@ body.mode-site-b #site-b-wrapper {
             </div>
           </div>
 
-          <div class="nv-float" aria-hidden="true">
-            <div class="nv-float-head"><span>Today's top 3</span><em>Example</em></div>
-            <ol>
-              <li><span>1</span>Follow up with past customers</li>
-              <li><span>2</span>Reply to new Google reviews</li>
-              <li><span>3</span>Plan this week's social posts</li>
-            </ol>
-          </div>
+          
         </div>
       </div>
     </section>
@@ -3999,12 +4137,7 @@ body.mode-site-b #site-b-wrapper {
         <div class="nv-split-copy">
           <h2 class="nv-h2" id="v2DailyTitle">Know the 3 tasks most likely to grow your revenue&nbsp;today.</h2>
           <p class="nv-lead">Each day, your assistant reviews your social media, YouTube, Google Business Profile, and CRM, then suggests the top 3 tasks Level&nbsp;9 will help you with&nbsp;today.</p>
-          <ul class="nv-sources" aria-label="What your assistant reviews">
-            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="3" width="14" height="14" rx="4" stroke="currentColor" stroke-width="1.6"/><circle cx="10" cy="10" r="3.2" stroke="currentColor" stroke-width="1.6"/><circle cx="14.2" cy="5.8" r="1" fill="currentColor"/></svg>Social media</li>
-            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="2.5" y="4.5" width="15" height="11" rx="3" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 7.8v4.4l3.8-2.2-3.8-2.2z" fill="currentColor"/></svg>YouTube</li>
-            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 17.5s-5.5-4.6-5.5-9a5.5 5.5 0 0111 0c0 4.4-5.5 9-5.5 9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="10" cy="8.4" r="2" stroke="currentColor" stroke-width="1.6"/></svg>Google Business Profile</li>
-            <li><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="7.5" cy="7" r="2.6" stroke="currentColor" stroke-width="1.6"/><path d="M2.8 16c.5-2.7 2.4-4.2 4.7-4.2s4.2 1.5 4.7 4.2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><circle cx="14" cy="7.8" r="2" stroke="currentColor" stroke-width="1.6"/><path d="M14.2 11.9c1.7.3 2.8 1.6 3.1 3.6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>CRM</li>
-          </ul>
+          
           <div class="nv-ph-row">
             <span class="nv-ph">Placeholder: revenue work included</span>
             <span class="nv-ph">Placeholder: tasks included</span>
@@ -4032,11 +4165,11 @@ body.mode-site-b #site-b-wrapper {
             </li>
             <li>
               <span class="nv-num">3</span>
-              <div><strong>Plan this week's social media posts.</strong><span>Social media</span></div>
+              <div><strong>Plan this week's social media&nbsp;posts.</strong><span>Social media</span></div>
               <span class="nv-chip">Send to Level&nbsp;9</span>
             </li>
           </ol>
-          <p class="nv-top3-note">Example only. Your assistant suggests tasks based on your own business.</p>
+          <p class="nv-top3-note">Example only. Your assistant suggests tasks based on your own&nbsp;business.</p>
         </div>
       </div>
     </section>
@@ -4045,7 +4178,7 @@ body.mode-site-b #site-b-wrapper {
     <section class="nv-sec nv-how" id="sb-how" aria-labelledby="v2HowTitle">
       <div class="nv-wrap">
         <div class="nv-center">
-          <h2 class="nv-h2" id="v2HowTitle">Send one message. Get finished work&nbsp;back.</h2>
+          <h2 class="nv-h2" id="v2HowTitle">Send one message.<br>Get finished work&nbsp;back.</h2>
           <p class="nv-lead">You only do the first and last step.</p>
         </div>
         <ol class="nv-steps">
@@ -4059,7 +4192,7 @@ body.mode-site-b #site-b-wrapper {
             <div class="nv-step-ui" aria-hidden="true">
               <div class="nv-mini-work">
                 <div class="nv-mini-row"><span class="nv-mini-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M8 1.8l1.5 3.6 3.7.4-2.8 2.5.8 3.7L8 10.1 4.8 12l.8-3.7L2.8 5.8l3.7-.4L8 1.8z" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/></svg></span>AI drafts your content</div>
-                <div class="nv-mini-row nv-mini-ok"><span class="nv-mini-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.3l3 3 6-6.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Checked by a Level&nbsp;9 person</div>
+                <div class="nv-mini-row nv-mini-ok"><span class="nv-mini-ico"><svg width="15" height="15" viewBox="0 0 16 16" fill="none"><path d="M3.5 8.3l3 3 6-6.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>Checked by a Level&nbsp;9&nbsp;person</span></div>
               </div>
             </div>
             <div class="nv-step-text"><span class="nv-step-n">2</span><h3>AI does the work, and a Level&nbsp;9 person checks&nbsp;it.</h3></div>
@@ -4158,9 +4291,9 @@ body.mode-site-b #site-b-wrapper {
               <p class="nv-res-formula" id="sbResFormula">250 past customers quiet for 90+ days x $485 average sale = $121,250 in repeat sales sitting inside your own customer list.</p>
 
               <div class="nv-res-rows">
-                <div class="nv-res-row"><span>If 5 past customers buy once more</span><strong id="sbRes5">$2,425</strong></div>
-                <div class="nv-res-row"><span>If 10 past customers buy once more</span><strong id="sbRes10">$4,850</strong></div>
-                <div class="nv-res-row"><span>If 10 return twice per year</span><strong id="sbRes20">$9,700 per year</strong></div>
+                <div class="nv-res-row"><span>If 5 past customers buy once&nbsp;more</span><strong id="sbRes5">$2,425</strong></div>
+                <div class="nv-res-row"><span>If 10 past customers buy once&nbsp;more</span><strong id="sbRes10">$4,850</strong></div>
+                <div class="nv-res-row"><span>If 10 return twice per&nbsp;year</span><strong id="sbRes20">$9,700 per year</strong></div>
                 <div class="nv-res-row" id="sbResQuotesRow" style="display:none;"><span>Plus open quotes waiting on follow-up</span><strong id="sbResQuotesVal">$18,500</strong></div>
               </div>
 
@@ -4216,11 +4349,11 @@ body.mode-site-b #site-b-wrapper {
             </div>
             <div class="nv-role">
               <span class="nv-role-ico" aria-hidden="true"><svg viewBox="0 0 20 20" fill="none"><path d="M3.5 8.2v3.6h2.6l6.4 3.4V4.8L6.1 8.2H3.5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M15 7.6a3.4 3.4 0 010 4.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
-              <h3>Marketing and CRM support</h3>
+              <h3>Marketing&nbsp;and&nbsp;CRM&nbsp;support</h3>
               <p>Runs your campaigns and keeps your CRM up to date.</p>
             </div>
           </div>
-          <p class="nv-roles-note">Role duties shown are examples for Joe to confirm.</p>
+          
         </div>
       </div>
     </section>
@@ -4252,7 +4385,7 @@ body.mode-site-b #site-b-wrapper {
     <section class="nv-sec nv-paths" id="sb-paths" aria-labelledby="v2PathsTitle">
       <div class="nv-wrap">
         <div class="nv-center">
-          <h2 class="nv-h2" id="v2PathsTitle">Start with one assistant. Add more when you're&nbsp;ready.</h2>
+          <h2 class="nv-h2" id="v2PathsTitle">Start with one assistant.<br>Add more when you're&nbsp;ready.</h2>
         </div>
         <div class="nv-cards">
           <article class="nv-card nv-card-featured">
