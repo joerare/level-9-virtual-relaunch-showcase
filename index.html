@@ -2744,6 +2744,18 @@ body.mode-site-b #site-b-wrapper {
  #site-b-wrapper #sb-money-check .nv-own-row > span#sbOwnCalcLabel{font-size:14px}
  #site-b-wrapper #sb-money-check .nv-own-row > strong{font-size:20px}
 }
+
+/* Hero CTA update */
+#site-b-wrapper .nv-hero-actions{flex-direction:column;align-items:flex-start;gap:18px}
+#site-b-wrapper .nv-hero-cta{white-space:nowrap;min-width:300px;max-width:100%}
+#site-b-wrapper a.nv-hero-money-link{display:inline;font-size:15px;font-weight:500;line-height:1.5;color:var(--blue);text-decoration:underline;text-decoration-color:rgba(16,64,109,.35);text-underline-offset:4px;text-wrap:balance}
+#site-b-wrapper a.nv-hero-money-link:hover{text-decoration-color:var(--blue)}
+#site-b-wrapper a.nv-hero-money-link span{text-decoration:none;display:inline-block;margin-left:3px}
+#site-b-wrapper button.nv-drawer-btn{font-size:17px}
+@media (max-width:640px){
+ #site-b-wrapper .nv-hero-actions{align-items:stretch;gap:18px}
+ #site-b-wrapper a.nv-hero-money-link{align-self:flex-start;max-width:100%}
+}
 </style>
 </head>
 <body class="mode-site-b">
@@ -4047,7 +4059,7 @@ body.mode-site-b #site-b-wrapper {
         <a href="#sb-paths">Ways to Start</a>
       </nav>
       <div class="v2h-actions">
-        <a href="#sb-money-check" class="nv-btn nv-btn-navy v2h-btn">Run Your Money Check</a>
+        <button type="button" class="nv-btn nv-btn-navy v2h-btn" data-nv-dialog="signup">Get My AI Assistant</button>
       </div>
       <button type="button" class="sb-burger" id="sbBurger" aria-expanded="false" aria-controls="sbMobileDrawer">Menu</button>
     </div>
@@ -4057,7 +4069,7 @@ body.mode-site-b #site-b-wrapper {
       <a href="#sb-money-check">Money Check</a>
       <a href="#sb-human">Human Teams</a>
       <a href="#sb-paths">Ways to Start</a>
-      <a href="#sb-money-check" class="nv-btn nv-btn-gold nv-drawer-btn">Run Your Money Check</a>
+      <button type="button" class="nv-btn nv-btn-gold nv-drawer-btn" data-nv-dialog="signup">Get My AI Assistant</button>
     </div>
   </header>
 
@@ -4073,8 +4085,8 @@ body.mode-site-b #site-b-wrapper {
           </h1>
           <p class="nv-hero-lead">Bring back past customers, follow up on leads, and keep your marketing going. AI does the work, a Level&nbsp;9 person checks it, and you approve it in&nbsp;chat.</p>
           <div class="nv-hero-actions">
-            <a href="#sb-money-check" class="nv-btn nv-btn-gold nv-btn-lg">Run Your Personalized 60-Second Money&nbsp;Check</a>
-            <a href="#sb-how" class="nv-link">See How It Works <span aria-hidden="true">&rarr;</span></a>
+            <button type="button" class="nv-btn nv-btn-gold nv-btn-lg nv-hero-cta" data-nv-dialog="signup">Get My AI Assistant</button>
+            <a href="#sb-money-check" class="nv-hero-money-link">Or run your free 60-Second Money&nbsp;Check <span aria-hidden="true">&rarr;</span></a>
           </div>
         </div>
 
