@@ -2944,6 +2944,43 @@ body.mode-site-b #site-b-wrapper {
 @media (max-width:640px){
   #site-b-wrapper .s3-hero h1{font-size:36px}
 }
+
+/* Creative director review: company-level services cards */
+#site-b-wrapper .s3-help-grid{grid-template-columns:1fr;align-items:stretch;gap:24px}
+#site-b-wrapper .s3-offer{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);align-items:center;gap:48px}
+#site-b-wrapper .s3-offer-main{min-width:0}
+#site-b-wrapper .s3-offer-side{min-width:0}
+#site-b-wrapper .s3-offer-main > p{font-size:17px;color:var(--body)}
+#site-b-wrapper .s3-offer .s3-offer-kicker{margin-bottom:12px;font-size:15px;font-weight:700;color:var(--blue)}
+#site-b-wrapper .s3-offer .s3-ph-row{margin-top:20px}
+#site-b-wrapper .s3-offer-ai{background:#0F2744;border-color:#0F2744}
+#site-b-wrapper .s3-offer-ai h3{color:#fff}
+#site-b-wrapper .s3-offer-ai .s3-offer-kicker{color:#FDC213}
+#site-b-wrapper .s3-offer-ai .s3-offer-main > p:not(.s3-offer-kicker){color:#E6EEF6}
+#site-b-wrapper .s3-offer-ai .s3-ph{background:transparent;color:#E6EEF6;border-color:rgba(255,255,255,.4)}
+#site-b-wrapper .s3-offer-ai .s3-offer-side{display:flex;flex-direction:column;align-items:flex-start;gap:20px;padding-left:48px;border-left:1px solid rgba(255,255,255,.16)}
+#site-b-wrapper .s3-offer .s3-price{margin:0;font-size:32px;line-height:1.2;font-weight:700;letter-spacing:-.025em;color:#fff}
+#site-b-wrapper .s3-offer .s3-btn{margin-top:28px}
+#site-b-wrapper .s3-offer-ai .s3-btn{margin-top:0}
+#site-b-wrapper .s3-offer .s3-roles{margin:0;gap:0}
+#site-b-wrapper .s3-offer .s3-roles li{padding:12px 0}
+#site-b-wrapper .s3-offer .s3-roles li:first-child{border-top:0;padding-top:0}
+#site-b-wrapper .s3-offer .s3-roles li:last-child{padding-bottom:0}
+#site-b-wrapper .s3-hero-sub{max-width:620px}
+@media (max-width:1024px){
+  #site-b-wrapper .s3-offer{grid-template-columns:1fr;align-items:stretch;gap:28px}
+  #site-b-wrapper .s3-offer-ai .s3-offer-side{padding-left:0;padding-top:24px;border-left:0;border-top:1px solid rgba(255,255,255,.16)}
+}
+@media (max-width:640px){
+  #site-b-wrapper .s3-offer{padding:26px;padding-bottom:26px}
+}
+@media (max-width:1024px){
+  #site-b-wrapper .s3-offer-human{display:flex;flex-direction:column;align-items:flex-start;gap:0}
+  #site-b-wrapper .s3-offer-human .s3-offer-main,
+  #site-b-wrapper .s3-offer-human .s3-offer-side{display:contents}
+  #site-b-wrapper .s3-offer-human .s3-roles{order:1;margin-top:28px}
+  #site-b-wrapper .s3-offer-human .s3-btn{order:2}
+}
 </style>
 </head>
 <body class="mode-site-b">
@@ -2955,7 +2992,7 @@ body.mode-site-b #site-b-wrapper {
   </div>
   <div class="site-switcher-pills" role="tablist" aria-label="Choose website version">
     <button type="button" class="site-switch-btn" id="btnSiteA" role="tab" aria-selected="false"><span class="sw-long">Site A: Current Showcase</span><span class="sw-short">Site A: Current</span></button>
-    <button type="button" class="site-switch-btn active" id="btnSiteB" role="tab" aria-selected="true"><span class="sw-long">Site B: Direct Response (AI + Human)</span><span class="sw-short">Site B: Direct Response</span></button>
+    <button type="button" class="site-switch-btn active" id="btnSiteB" role="tab" aria-selected="true"><span class="sw-long">Site B: New Homepage</span><span class="sw-short">Site B: New Homepage</span></button>
   </div>
   <div class="site-switcher-hint">Switch full websites anytime</div>
 </div>
@@ -4265,11 +4302,11 @@ body.mode-site-b #site-b-wrapper {
     <section class="s3-hero" aria-labelledby="s3HeroTitle">
       <div class="s3-wrap s3-hero-grid">
         <div class="s3-hero-copy">
-          <h1 id="s3HeroTitle">Win back past customers with Level&nbsp;9 follow-up.</h1>
-          <p class="s3-hero-sub">Level 9 follows up with past customers and open quotes, and you approve the&nbsp;work.</p>
+          <h1 id="s3HeroTitle">Run a more profitable business with Level&nbsp;9.</h1>
+          <p class="s3-hero-sub">Level 9 Virtual builds custom AI assistants and provides dedicated human team members for local small business&nbsp;owners.</p>
           <div class="s3-hero-actions">
             <button type="button" class="s3-btn s3-btn-gold s3-btn-lg" data-nv-dialog="signup">Get My AI Assistant</button>
-            <a class="s3-money-link" href="#sb-money-check">Or run your free 60-Second Money&nbsp;Check <span aria-hidden="true">&rarr;</span></a>
+            <a class="s3-money-link" href="#sb-money-check">Or run your free 60-Second Money&nbsp;Check</a>
           </div>
         </div>
         <div class="s3-hero-visual">
@@ -4450,28 +4487,36 @@ body.mode-site-b #site-b-wrapper {
           <h2 class="s3-h2" id="s3HelpTitle">Two ways Level 9 helps your business bring in&nbsp;revenue.</h2>
         </div>
         <div class="s3-help-grid">
-          <article class="s3-offer">
-            <p class="s3-offer-kicker">Custom AI assistants</p>
-            <h3>Built inside your own&nbsp;account.</h3>
-            <p>We build and integrate custom AI assistants inside your own account. Start with the AI Revenue Recovery Assistant.</p>
-            <p class="s3-price">$197 per month</p>
-            <div class="s3-ph-row">
-              <span class="s3-ph">Placeholder: offer name</span>
-              <span class="s3-ph">Placeholder: tasks included</span>
+          <article class="s3-offer s3-offer-ai">
+            <div class="s3-offer-main">
+              <p class="s3-offer-kicker">Custom AI assistants</p>
+              <h3>Built inside your own&nbsp;account.</h3>
+              <p>We build and integrate custom AI assistants inside your own account. Start with the AI Revenue Recovery Assistant.</p>
+              <div class="s3-ph-row">
+                <span class="s3-ph">Placeholder: offer name</span>
+                <span class="s3-ph">Placeholder: tasks included</span>
+              </div>
             </div>
-            <button type="button" class="s3-btn s3-btn-gold" data-nv-dialog="signup">Get My AI Assistant</button>
+            <div class="s3-offer-side">
+              <p class="s3-price">$197 per month</p>
+              <button type="button" class="s3-btn s3-btn-gold" data-nv-dialog="signup">Get My AI Assistant</button>
+            </div>
           </article>
           <article class="s3-offer s3-offer-human">
-            <p class="s3-offer-kicker">Dedicated human team members</p>
-            <h3>A person for an ongoing&nbsp;role.</h3>
-            <p>Add a dedicated Level&nbsp;9 team member when the work needs a person in the role every&nbsp;week.</p>
-            <ul class="s3-roles">
-              <li><strong>Back office.</strong> Keeps records, billing, and customer updates current.</li>
-              <li><strong>Sales support.</strong> Follows up with leads and open quotes so fewer deals go cold.</li>
-              <li><strong>Marketing.</strong> Keeps your campaigns and customer communication moving.</li>
-              <li><strong>CRM and marketing software support.</strong> Keeps your CRM and marketing software up to date.</li>
-            </ul>
-            <button type="button" class="s3-btn s3-btn-navy" data-nv-dialog="team">Ask About a Team Member</button>
+            <div class="s3-offer-main">
+              <p class="s3-offer-kicker">Dedicated human team members</p>
+              <h3>A person for an ongoing&nbsp;role.</h3>
+              <p>Add a dedicated Level&nbsp;9 team member when the work needs a person in the role every&nbsp;week.</p>
+              <button type="button" class="s3-btn s3-btn-navy" data-nv-dialog="team">Ask About a Team Member</button>
+            </div>
+            <div class="s3-offer-side">
+              <ul class="s3-roles">
+                <li><strong>Back office.</strong> Keeps records, billing, and customer updates current.</li>
+                <li><strong>Sales support.</strong> Follows up with leads and open quotes so fewer deals go cold.</li>
+                <li><strong>Marketing.</strong> Keeps your campaigns and customer communication moving.</li>
+                <li><strong>CRM and marketing software support.</strong> Keeps your CRM and marketing software up to date.</li>
+              </ul>
+            </div>
           </article>
         </div>
       </div>
@@ -4594,7 +4639,7 @@ body.mode-site-b #site-b-wrapper {
         <h2 id="s3FinalTitle">Start with an AI assistant built for your&nbsp;business.</h2>
         <div class="s3-hero-actions">
           <button type="button" class="s3-btn s3-btn-gold s3-btn-lg" data-nv-dialog="signup">Get My AI Assistant</button>
-          <a class="s3-money-link" href="#sb-money-check">Or run your free 60-Second Money&nbsp;Check <span aria-hidden="true">&rarr;</span></a>
+          <a class="s3-money-link" href="#sb-money-check">Or run your free 60-Second Money&nbsp;Check</a>
         </div>
       </div>
     </section>
